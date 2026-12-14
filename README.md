@@ -1,7 +1,7 @@
 # Stealth port-scan detection: testbed data, code and results
 
-Code, window-level feature files, frozen protocols and result files for the manuscript
-*"code and data for a manuscript under review "* (under review).
+Code, window-level feature files, frozen protocols and result files for a
+manuscript on stealth port-scan detection that is currently under review.
 
 All scan traffic is real Nmap traffic generated in an isolated VirtualBox testbed
 (attacker 10.0.10.100, target 10.0.10.20, internal network only).

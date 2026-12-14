@@ -1,0 +1,97 @@
+done count19 T3+T4 DT
+done count19 T3+T4 RF
+done count19 T3+T4 MLP
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796042459.157974     386 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796042460.240267     386 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796042466.122561     386 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+done count19 T3+T4 CNN-BiLSTM
+done count19 T3+T4 CNN-BiLSTM-Attn
+done count19 all_earlier DT
+done count19 all_earlier RF
+done count19 all_earlier MLP
+done count19 all_earlier CNN-BiLSTM
+done count19 all_earlier CNN-BiLSTM-Attn
+done scalefree14 T3+T4 DT
+done scalefree14 T3+T4 RF
+done scalefree14 T3+T4 MLP
+done scalefree14 T3+T4 CNN-BiLSTM
+done scalefree14 T3+T4 CNN-BiLSTM-Attn
+done scalefree14 all_earlier DT
+done scalefree14 all_earlier RF
+done scalefree14 all_earlier MLP
+done scalefree14 all_earlier CNN-BiLSTM
+done scalefree14 all_earlier CNN-BiLSTM-Attn
+
+=== test data: windows by timing and total ports; median packets per window (non-benign, non-decoy) ===
+ports   3.0   5.0   10.0  16.0
+timing                        
+T3       5.0   7.0  12.0  18.0
+T4       5.0   7.0  12.0  18.0
+T5       5.0   7.0  13.0   9.5
+T6       3.0   3.0   3.0   3.0
+T7       2.0   2.0   2.0   2.0
+T8       5.0   7.0  12.0  18.0
+T9       5.0   7.0  12.5  18.5
+
+=== summary (mean over seeds) ===
+                                         macro_f1  scan_recall  fpr_benign_mixed  fpr_benign_refused
+train       features    method                                                                      
+T3+T4       count19     CNN-BiLSTM          0.403        0.366               0.0               0.333
+                        CNN-BiLSTM-Attn     0.443        0.437               0.0               0.333
+                        DT                  0.588        0.565               0.0               0.000
+                        MLP                 0.396        0.370               0.0               1.000
+                        RF                  0.651        0.690               0.0               0.950
+            scalefree14 CNN-BiLSTM          0.772        0.863               0.0               1.000
+                        CNN-BiLSTM-Attn     0.784        0.874               0.0               1.000
+                        DT                  0.807        0.919               0.0               1.000
+                        MLP                 0.724        0.848               0.0               1.000
+                        RF                  0.797        0.917               0.0               1.000
+all_earlier count19     CNN-BiLSTM          0.908        0.992               0.0               0.800
+                        CNN-BiLSTM-Attn     0.859        0.956               0.0               0.817
+                        DT                  0.936        0.992               0.0               0.350
+                        MLP                 0.914        0.988               0.0               0.817
+                        RF                  0.882        0.992               0.0               0.983
+            scalefree14 CNN-BiLSTM          0.879        0.977               0.0               1.000
+                        CNN-BiLSTM-Attn     0.879        0.977               0.0               1.000
+                        DT                  0.854        0.984               0.0               1.000
+                        MLP                 0.878        0.992               0.0               1.000
+                        RF                  0.878        0.992               0.0               1.000
+none        -           rules               0.864        0.978               0.0               1.000
+
+=== H1: trained on T3+T4, count features: scan recall by timing x ports (all five models averaged) ===
+ports     3     5     10    16
+timing                        
+T3      0.62  0.86  0.97  0.99
+T4      0.63  0.86  0.97  0.99
+T5      0.33  0.44  0.53  0.34
+T6      0.18  0.21  0.19  0.18
+T7      0.10  0.14  0.13  0.13
+T8      0.55  0.85  1.00  1.00
+T9      0.18  0.31  0.48  0.57
+
+=== scan recall by timing x ports: scale-free, T3+T4 (five models averaged) ===
+ports     3     5     10    16
+timing                        
+T3      0.83  0.90  0.99  1.00
+T4      0.83  0.90  0.99  1.00
+T5      0.93  0.95  1.00  0.91
+T6      0.92  0.88  0.94  0.89
+T7      0.90  0.84  0.84  0.81
+T8      0.95  0.95  1.00  1.00
+T9      0.52  0.53  0.56  0.61
+
+=== scan recall by timing x ports: rules ===
+ports     3     5     10    16
+timing                        
+T3      0.91  1.00  1.00  1.00
+T4      0.91  1.00  1.00  1.00
+T5      1.00  1.00  1.00  1.00
+T6      1.00  1.00  1.00  1.00
+T7      0.86  0.94  0.93  0.96
+T8      1.00  1.00  1.00  1.00
+T9      1.00  1.00  1.00  1.00
+DONE
+EXIT 0

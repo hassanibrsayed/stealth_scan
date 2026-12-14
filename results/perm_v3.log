@@ -1,0 +1,99 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795871641.559477     365 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795871642.019182     365 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795871644.735942     365 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+windows 2080 features 19 ['n_pkts', 'n_dports', 'n_sports', 'syn', 'fin', 'rst', 'ack', 'psh', 'urg', 'n_null', 'n_xmas', 'n_fin_only', 'n_syn_only', 'avg_pkt_size', 'mean_iat', 'std_iat', 'pkts_per_s', 'n_src_concurrent', 'ports_per_pkt']
+done RF seed=0 fold=0
+done RF seed=0 fold=1
+done RF seed=0 fold=2
+done RF seed=0 fold=3
+done RF seed=0 fold=4
+done RF seed=1 fold=0
+done RF seed=1 fold=1
+done RF seed=1 fold=2
+done RF seed=1 fold=3
+done RF seed=1 fold=4
+done RF seed=2 fold=0
+done RF seed=2 fold=1
+done RF seed=2 fold=2
+done RF seed=2 fold=3
+done RF seed=2 fold=4
+done CNN-BiLSTM seed=0 fold=0
+done CNN-BiLSTM seed=0 fold=1
+done CNN-BiLSTM seed=0 fold=2
+done CNN-BiLSTM seed=0 fold=3
+done CNN-BiLSTM seed=0 fold=4
+done CNN-BiLSTM-Attn seed=0 fold=0
+done CNN-BiLSTM-Attn seed=0 fold=1
+done CNN-BiLSTM-Attn seed=0 fold=2
+done CNN-BiLSTM-Attn seed=0 fold=3
+done CNN-BiLSTM-Attn seed=0 fold=4
+
+=== overall macro-F1 drop when group is shuffled (mean over folds/seeds) ===
+model                 CNN-BiLSTM  CNN-BiLSTM-Attn      RF
+name                                                     
+TCP flag counts           0.6227           0.6155  0.7286
+Source concurrency        0.1951           0.1979  0.1670
+Port diversity            0.3008           0.2649  0.1279
+Inter-arrival / rate      0.0038           0.0035  0.0000
+Packet count              0.0000           0.0000  0.0000
+Packet size               0.0023           0.0020  0.0000
+
+=== overall macro-F1 drop when feature is shuffled (mean over folds/seeds) ===
+model             CNN-BiLSTM  CNN-BiLSTM-Attn      RF
+name                                                 
+n_src_concurrent      0.1960           0.1950  0.1670
+n_sports              0.1344           0.1164  0.1221
+ports_per_pkt         0.1652           0.1720  0.0008
+psh                   0.0394           0.0133  0.0004
+n_null                0.1254           0.1008  0.0003
+ack                   0.0145           0.0052  0.0002
+n_fin_only            0.0884           0.0394  0.0001
+fin                   0.1561           0.0776  0.0000
+avg_pkt_size          0.0020           0.0023  0.0000
+n_pkts                0.0000           0.0000  0.0000
+mean_iat              0.0029           0.0033  0.0000
+rst                   0.0078           0.0030  0.0000
+n_syn_only            0.0900           0.1099  0.0000
+pkts_per_s            0.0049           0.0093  0.0000
+n_xmas                0.0168           0.0182  0.0000
+syn                   0.1269           0.1100  0.0000
+std_iat               0.0058           0.0008  0.0000
+urg                   0.0257           0.0133  0.0000
+n_dports              0.0066          -0.0007 -0.0000
+
+=== per-class F1 drop by feature group ===
+
+ RF
+class                 CONNECT  DECOY    FIN  NORMAL   NULL    SYN   XMAS
+name                                                                    
+Inter-arrival / rate    0.000  0.000  0.000   0.000  0.000  0.000  0.000
+Packet count            0.000  0.000  0.000   0.000  0.000  0.000  0.000
+Packet size             0.000  0.000  0.000   0.000  0.000  0.000  0.000
+Port diversity          0.748  0.000  0.001   0.005  0.002  0.140  0.000
+Source concurrency      0.005  0.495  0.000   0.001  0.000  0.668  0.000
+TCP flag counts         0.705  0.227  0.884   0.838  0.882  0.683  0.881
+
+ CNN-BiLSTM
+class                 CONNECT  DECOY    FIN  NORMAL   NULL    SYN   XMAS
+name                                                                    
+Inter-arrival / rate    0.000  0.002  0.003   0.004  0.004  0.013  0.001
+Packet count            0.000  0.000  0.000   0.000  0.000  0.000  0.000
+Packet size             0.007  0.000  0.001   0.003  0.002  0.001  0.001
+Port diversity          0.826  0.071  0.068   0.771  0.060  0.188  0.120
+Source concurrency      0.002  0.508  0.064   0.047  0.037  0.669  0.039
+TCP flag counts         0.795  0.272  0.849   0.083  0.861  0.662  0.835
+
+ CNN-BiLSTM-Attn
+class                 CONNECT  DECOY    FIN  NORMAL   NULL    SYN   XMAS
+name                                                                    
+Inter-arrival / rate    0.009  0.001  0.002   0.005  0.000  0.007  0.000
+Packet count            0.000  0.000  0.000   0.000  0.000  0.000  0.000
+Packet size             0.005  0.001  0.000   0.003  0.000  0.005  0.000
+Port diversity          0.784  0.072  0.076   0.685  0.057  0.136  0.043
+Source concurrency      0.014  0.531  0.113   0.003  0.045  0.679  0.000
+TCP flag counts         0.780  0.203  0.857   0.062  0.868  0.673  0.866
+saved fig_perm_importance_groups.png
+saved perm_importance.csv

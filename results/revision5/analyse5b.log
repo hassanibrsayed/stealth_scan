@@ -1,0 +1,79 @@
+== (a) packets per capture (sum over windows) and span, T5-T7, hard sessions
+        mean            min        max        count        
+timing    T5    T6   T7  T5  T6 T7  T5  T6 T7    T5  T6  T7
+label                                                      
+FIN     21.0  12.0  6.0  21  12  6  21  12  6    10  10  10
+NULL    20.9  12.0  6.0  20  12  6  21  12  6    10  10  10
+SYN     21.0  11.0  6.0  21  11  6  21  11  6    10  10  10
+XMAS    21.0  12.0  6.0  21  12  6  21  12  6    10  10  10
+
+== (b) dropped windows (fewer than 2 packets) per condition
+                                     dropped  kept  dropped_share
+coll              cond                                           
+batch C           BUSY refused-only        0    20          0.000
+                  BUSY/NORMAL              0    22          0.000
+                  CONNECT                  0    16          0.000
+                  DECOY T3                 0    48          0.000
+                  DECOY T4                 0    48          0.000
+                  scan T3                  0    32          0.000
+                  scan T4                  0    32          0.000
+                  scan T5                  0    40          0.000
+                  scan T6                 20   108          0.156
+                  scan T7                118   108          0.522
+                  scan T8                  0    32          0.000
+                  scan T9                  0    32          0.000
+first collections BUSY/NORMAL              1   267          0.004
+                  CONNECT                  0    65          0.000
+                  DECOY T1                18   138          0.115
+                  DECOY T2                 0   162          0.000
+                  DECOY T3                 0   240          0.000
+                  DECOY T4                 0   240          0.000
+                  scan T1                 11   108          0.092
+                  scan T2                  3   120          0.024
+                  scan T3                  0   160          0.000
+                  scan T4                  0   160          0.000
+                  scan T5                  0    80          0.000
+                  scan T6                 39   150          0.206
+                  scan T7                120   110          0.522
+                  scan T8                  0    40          0.000
+                  scan T9                  0    40          0.000
+                   dropped  kept
+coll                            
+batch C                138   538
+first collections      192  2080
+packets in dropped windows (all 1): 330
+
+== (c) batch C, all_earlier, norm14: windows wrong per model and seed
+                     n  wrong  wrong_refused
+model        seed                           
+MLP          0     538     24             20
+             1     538     24             20
+             2     538     24             20
+MLP-balanced 0     538     24             20
+             1     538     24             20
+             2     538     24             20
+RF           0     538     24             20
+             1     538     24             20
+             2     538     24             20
+all 9 error sets identical: True | size 24
+errors by true label/timing/group type:
+pred            CONNECT  NORMAL
+label   timing                 
+CONNECT T3            0       2
+        T4            0       2
+NORMAL  CR01          2       0
+        CR02          2       0
+        CR03          2       0
+        CR04          2       0
+        CR05          2       0
+        CR06          2       0
+        CR07          2       0
+        CR08          2       0
+        CR09          2       0
+        CR10          2       0
+refused-only windows among errors: 20 | non-refused errors: 4
+                  group    label timing    pred  n_pkts
+36088  CONNECT_T3_n03r1  CONNECT     T3  NORMAL       7
+36089  CONNECT_T3_n03r2  CONNECT     T3  NORMAL       7
+36096  CONNECT_T4_n03r1  CONNECT     T4  NORMAL       7
+36097  CONNECT_T4_n03r2  CONNECT     T4  NORMAL       7

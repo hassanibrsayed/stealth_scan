@@ -1,0 +1,28 @@
+coll,cond,dropped,kept,dropped_share
+batch C,BUSY refused-only,0,20,0.0
+batch C,BUSY/NORMAL,0,22,0.0
+batch C,CONNECT,0,16,0.0
+batch C,DECOY T3,0,48,0.0
+batch C,DECOY T4,0,48,0.0
+batch C,scan T3,0,32,0.0
+batch C,scan T4,0,32,0.0
+batch C,scan T5,0,40,0.0
+batch C,scan T6,20,108,0.156
+batch C,scan T7,118,108,0.522
+batch C,scan T8,0,32,0.0
+batch C,scan T9,0,32,0.0
+first collections,BUSY/NORMAL,1,267,0.004
+first collections,CONNECT,0,65,0.0
+first collections,DECOY T1,18,138,0.115
+first collections,DECOY T2,0,162,0.0
+first collections,DECOY T3,0,240,0.0
+first collections,DECOY T4,0,240,0.0
+first collections,scan T1,11,108,0.092
+first collections,scan T2,3,120,0.024
+first collections,scan T3,0,160,0.0
+first collections,scan T4,0,160,0.0
+first collections,scan T5,0,80,0.0
+first collections,scan T6,39,150,0.206
+first collections,scan T7,120,110,0.522
+first collections,scan T8,0,40,0.0
+first collections,scan T9,0,40,0.0

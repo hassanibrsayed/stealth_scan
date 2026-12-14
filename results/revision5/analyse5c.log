@@ -1,0 +1,54 @@
+windows (all, before the 2-packet rule) per capture, by timing/label:
+label   FIN  NULL  SYN  XMAS
+timing                      
+T6      5.0   5.0  3.9   5.0
+T7      6.0   6.0  5.0   6.0
+
+retained windows per capture:
+label   FIN  NULL  SYN  XMAS
+timing                      
+T6      4.0   4.0  3.0   4.0
+T7      3.0   3.0  2.0   3.0
+
+packet counts of all windows (kept+dropped), distribution:
+timing  label   
+T6      FIN    1    10.0
+               3    40.0
+               5     NaN
+               2     NaN
+               4     NaN
+        NULL   1    10.0
+               3    40.0
+               5     NaN
+               2     NaN
+               4     NaN
+        SYN    1     9.0
+               3    20.0
+               5    10.0
+               2     NaN
+               4     NaN
+        XMAS   1    10.0
+               3    40.0
+               5     NaN
+               2     NaN
+               4     NaN
+T7      FIN    1    30.0
+               3     NaN
+               5     NaN
+               2    30.0
+               4     NaN
+        NULL   1    30.0
+               3     NaN
+               5     NaN
+               2    30.0
+               4     NaN
+        SYN    1    30.0
+               3     NaN
+               5     NaN
+               2    10.0
+               4    10.0
+        XMAS   1    30.0
+               3     NaN
+               5     NaN
+               2    30.0
+               4     NaN

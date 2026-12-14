@@ -1,0 +1,92 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795949914.829280     542 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795949915.336656     542 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795949918.970606     542 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+windows: 2080 | classes: ['CONNECT', 'DECOY', 'FIN', 'NORMAL', 'NULL', 'SYN', 'XMAS']
+label
+DECOY      780
+NORMAL     267
+XMAS       251
+FIN        247
+NULL       245
+SYN        225
+CONNECT     65
+done fset=no_rep seed=0 fold=0
+done fset=no_rep seed=0 fold=1
+done fset=no_rep seed=0 fold=2
+done fset=no_rep seed=0 fold=3
+done fset=no_rep seed=0 fold=4
+done fset=no_rep seed=1 fold=0
+done fset=no_rep seed=1 fold=1
+done fset=no_rep seed=1 fold=2
+done fset=no_rep seed=1 fold=3
+done fset=no_rep seed=1 fold=4
+done fset=no_rep seed=2 fold=0
+done fset=no_rep seed=2 fold=1
+done fset=no_rep seed=2 fold=2
+done fset=no_rep seed=2 fold=3
+done fset=no_rep seed=2 fold=4
+done fset=no_rep_no_src seed=0 fold=0
+done fset=no_rep_no_src seed=0 fold=1
+done fset=no_rep_no_src seed=0 fold=2
+done fset=no_rep_no_src seed=0 fold=3
+done fset=no_rep_no_src seed=0 fold=4
+done fset=no_rep_no_src seed=1 fold=0
+done fset=no_rep_no_src seed=1 fold=1
+done fset=no_rep_no_src seed=1 fold=2
+done fset=no_rep_no_src seed=1 fold=3
+done fset=no_rep_no_src seed=1 fold=4
+done fset=no_rep_no_src seed=2 fold=0
+done fset=no_rep_no_src seed=2 fold=1
+done fset=no_rep_no_src seed=2 fold=2
+done fset=no_rep_no_src seed=2 fold=3
+done fset=no_rep_no_src seed=2 fold=4
+
+=== macro-F1 / accuracy (mean +- std over seeds x folds) ===
+                              macro_f1             acc        
+                                  mean     std    mean     std
+fset          model                                           
+no_rep        CNN-BiLSTM        0.9953  0.0102  0.9974  0.0049
+              CNN-BiLSTM-Attn   0.9994  0.0014  0.9994  0.0014
+              DT                1.0000  0.0000  1.0000  0.0000
+              MLP               1.0000  0.0000  1.0000  0.0000
+              RF                1.0000  0.0000  1.0000  0.0000
+no_rep_no_src CNN-BiLSTM        0.9135  0.0607  0.8796  0.1054
+              CNN-BiLSTM-Attn   0.9188  0.0597  0.8895  0.1050
+              DT                0.9328  0.0114  0.9213  0.0133
+              MLP               0.9350  0.0101  0.9274  0.0115
+              RF                0.9405  0.0093  0.9245  0.0126
+
+=== per-class F1 (fset=no_rep) ===
+                 f1_CONNECT  f1_DECOY  f1_FIN  f1_NORMAL  f1_NULL  f1_SYN  f1_XMAS
+model                                                                             
+CNN-BiLSTM            0.975     0.997   1.000      0.997    0.999   0.998      1.0
+CNN-BiLSTM-Attn       1.000     1.000   0.999      0.998    1.000   0.999      1.0
+DT                    1.000     1.000   1.000      1.000    1.000   1.000      1.0
+MLP                   1.000     1.000   1.000      1.000    1.000   1.000      1.0
+RF                    1.000     1.000   1.000      1.000    1.000   1.000      1.0
+
+=== recall on scans by timing (fset=no_rep) ===
+                 recall_T1  recall_T2  recall_T3  recall_T4  recall_T5  recall_T6  recall_T7  recall_T8  recall_T9
+model                                                                                                             
+CNN-BiLSTM           0.986        1.0        1.0        1.0        1.0        1.0        1.0        1.0        1.0
+CNN-BiLSTM-Attn      0.999        1.0        1.0        1.0        1.0        1.0        1.0        1.0        1.0
+DT                   1.000        1.0        1.0        1.0        1.0        1.0        1.0        1.0        1.0
+MLP                  1.000        1.0        1.0        1.0        1.0        1.0        1.0        1.0        1.0
+RF                   1.000        1.0        1.0        1.0        1.0        1.0        1.0        1.0        1.0
+
+=== paired Wilcoxon on macro-F1 (fset=no_rep, pairs = seed x fold) ===
+CNN-BiLSTM-Attn vs RF: mean diff -0.0006, p=0.109, n=15
+CNN-BiLSTM-Attn vs CNN-BiLSTM: mean diff +0.0041, p=0.172, n=15
+saved -> res_sf.csv
+
+=== cross-condition (fset=no_rep): train on ['T3', 'T4'] scans; test on all other timings/options ===
+                 n_train    n_test  macro_f1  recall_T1  recall_T2  recall_T5  recall_T6  recall_T7  recall_T8  recall_T9
+model                                                                                                                    
+CNN-BiLSTM       969.667  1110.333     0.786      0.766      0.995      1.000      0.684      0.485        1.0      0.500
+CNN-BiLSTM-Attn  969.667  1110.333     0.778      0.453      0.968      1.000      0.711      0.612        1.0      0.750
+DT               969.667  1110.333     0.928      0.787      0.985      1.000      1.000      0.970        1.0      0.833
+MLP              969.667  1110.333     0.876      0.818      0.997      1.000      0.956      0.700        1.0      1.000
+RF               969.667  1110.333     0.897      0.902      0.980      0.875      0.867      0.909        1.0      1.000

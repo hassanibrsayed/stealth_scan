@@ -1,0 +1,65 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795346648.219542     289 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795346648.756980     289 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795346652.697312     289 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+[A] seed=0 DT cfg={'d': None, 'l': 1} inner=0.996 F1=0.702 (0s)
+[A] seed=0 RF cfg={'d': None, 'l': 1, 'mf': 'sqrt'} inner=1.000 F1=0.673 (57s)
+[A] seed=0 MLP cfg={'h': (128, 64), 'a': 0.0001} inner=0.997 F1=0.465 (65s)
+[A] seed=0 CNN-BiLSTM cfg={'c': (16, 32, 32, 0.2)} inner=0.991 F1=0.470 (639s)
+[A] seed=0 CNN-BiLSTM-Attn cfg={'c': (16, 32, 32, 0.2)} inner=0.997 F1=0.336 (1181s)
+[A] seed=1 DT cfg={'d': None, 'l': 1} inner=0.999 F1=0.714 (1182s)
+[A] seed=1 RF cfg={'d': None, 'l': 1, 'mf': 'sqrt'} inner=1.000 F1=0.764 (1266s)
+[A] seed=1 MLP cfg={'h': (64,), 'a': 0.0001} inner=0.998 F1=0.460 (1286s)
+[A] seed=1 CNN-BiLSTM cfg={'c': (16, 32, 32, 0.2)} inner=0.925 F1=0.395 (1893s)
+[A] seed=1 CNN-BiLSTM-Attn cfg={'c': (16, 32, 32, 0.2)} inner=0.973 F1=0.355 (2413s)
+[A] seed=2 DT cfg={'d': None, 'l': 1} inner=0.994 F1=0.728 (2414s)
+[A] seed=2 RF cfg={'d': None, 'l': 1, 'mf': 'sqrt'} inner=1.000 F1=0.786 (2491s)
+[A] seed=2 MLP cfg={'h': (64,), 'a': 0.0001} inner=1.000 F1=0.325 (2508s)
+[A] seed=2 CNN-BiLSTM cfg={'c': (16, 32, 32, 0.2)} inner=0.995 F1=0.370 (3186s)
+[A] seed=2 CNN-BiLSTM-Attn cfg={'c': (16, 32, 32, 0.2)} inner=0.971 F1=0.300 (3707s)
+[B] fold=0 DT cfg={'d': None, 'l': 1} F1=1.0000 (3707s)
+[B] fold=0 RF cfg={'d': None, 'l': 1, 'mf': 'sqrt'} F1=1.0000 (3777s)
+[B] fold=0 MLP cfg={'h': (256, 128), 'a': 0.0001} F1=1.0000 (3806s)
+[B] fold=0 CNN-BiLSTM cfg={'c': (16, 32, 32, 0.4)} F1=1.0000 (4502s)
+[B] fold=0 CNN-BiLSTM-Attn cfg={'c': (32, 64, 64, 0.4)} F1=1.0000 (5039s)
+[B] fold=1 DT cfg={'d': None, 'l': 1} F1=1.0000 (5041s)
+[B] fold=1 RF cfg={'d': None, 'l': 1, 'mf': 'sqrt'} F1=1.0000 (5094s)
+[B] fold=1 MLP cfg={'h': (256, 128), 'a': 0.0001} F1=1.0000 (5117s)
+[B] fold=1 CNN-BiLSTM cfg={'c': (32, 64, 64, 0.4)} F1=1.0000 (5807s)
+[B] fold=1 CNN-BiLSTM-Attn cfg={'c': (16, 32, 32, 0.2)} F1=1.0000 (6362s)
+[B] fold=2 DT cfg={'d': None, 'l': 1} F1=1.0000 (6363s)
+[B] fold=2 RF cfg={'d': None, 'l': 1, 'mf': 'sqrt'} F1=1.0000 (6416s)
+[B] fold=2 MLP cfg={'h': (256, 128), 'a': 0.0001} F1=1.0000 (6438s)
+[B] fold=2 CNN-BiLSTM cfg={'c': (16, 32, 32, 0.2)} F1=0.9970 (6929s)
+[B] fold=2 CNN-BiLSTM-Attn cfg={'c': (32, 64, 64, 0.2)} F1=1.0000 (7278s)
+[B] fold=3 DT cfg={'d': None, 'l': 1} F1=0.9927 (7279s)
+[B] fold=3 RF cfg={'d': None, 'l': 1, 'mf': 'sqrt'} F1=0.9927 (7304s)
+[B] fold=3 MLP cfg={'h': (64,), 'a': 0.0001} F1=0.9927 (7319s)
+[B] fold=3 CNN-BiLSTM cfg={'c': (16, 32, 32, 0.2)} F1=0.9899 (7724s)
+[B] fold=3 CNN-BiLSTM-Attn cfg={'c': (16, 32, 32, 0.2)} F1=0.9900 (8073s)
+[B] fold=4 DT cfg={'d': None, 'l': 1} F1=1.0000 (8073s)
+[B] fold=4 RF cfg={'d': None, 'l': 1, 'mf': 'sqrt'} F1=1.0000 (8104s)
+[B] fold=4 MLP cfg={'h': (256, 128), 'a': 0.0001} F1=1.0000 (8115s)
+[B] fold=4 CNN-BiLSTM cfg={'c': (32, 64, 64, 0.4)} F1=1.0000 (8490s)
+[B] fold=4 CNN-BiLSTM-Attn cfg={'c': (16, 32, 32, 0.2)} F1=1.0000 (8822s)
+
+=== A: cross-condition, tuned (mean of seeds) ===
+                 inner_cv  macro_f1  recall_T1  recall_T2  recall_T5  recall_T6  recall_T7  recall_T8  recall_T9
+model                                                                                                           
+CNN-BiLSTM          0.970     0.412      0.000      0.686      0.079      0.000      0.000        1.0      0.992
+CNN-BiLSTM-Attn     0.980     0.330      0.020      0.263      0.208      0.067      0.061        1.0      0.825
+DT                  0.996     0.715      0.690      0.959      0.792      0.267      0.242        1.0      0.750
+MLP                 0.998     0.417      0.000      0.630      0.000      0.000      0.000        1.0      1.000
+RF                  1.000     0.741      0.682      0.976      0.854      0.300      0.242        1.0      0.983
+
+=== B: nested CV macro-F1 (seed 0, 5 folds) ===
+                   mean     std
+model                          
+CNN-BiLSTM       0.9974  0.0044
+CNN-BiLSTM-Attn  0.9980  0.0045
+DT               0.9985  0.0033
+MLP              0.9985  0.0033
+RF               0.9985  0.0033
+DONE

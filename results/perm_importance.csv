@@ -1,0 +1,601 @@
+model,kind,name,class,drop
+CNN-BiLSTM,feature,ack,ALL,0.014482457356076641
+CNN-BiLSTM,feature,ack,CONNECT,0.003019943019943021
+CNN-BiLSTM,feature,ack,DECOY,0.009104008988711389
+CNN-BiLSTM,feature,ack,FIN,0.010931495034663714
+CNN-BiLSTM,feature,ack,NORMAL,0.0036902073985157122
+CNN-BiLSTM,feature,ack,NULL,0.03003005816514434
+CNN-BiLSTM,feature,ack,SYN,0.02276638266148054
+CNN-BiLSTM,feature,ack,XMAS,0.021835106224077756
+CNN-BiLSTM,feature,avg_pkt_size,ALL,0.0019575494644159487
+CNN-BiLSTM,feature,avg_pkt_size,CONNECT,0.007407407407407418
+CNN-BiLSTM,feature,avg_pkt_size,DECOY,0.0
+CNN-BiLSTM,feature,avg_pkt_size,FIN,0.0006103909360008153
+CNN-BiLSTM,feature,avg_pkt_size,NORMAL,0.0029986893840104707
+CNN-BiLSTM,feature,avg_pkt_size,NULL,0.0016161616161616086
+CNN-BiLSTM,feature,avg_pkt_size,SYN,0.0006741573033707881
+CNN-BiLSTM,feature,avg_pkt_size,XMAS,0.0003960396039603964
+CNN-BiLSTM,feature,fin,ALL,0.1561190404228438
+CNN-BiLSTM,feature,fin,CONNECT,0.4156561485132733
+CNN-BiLSTM,feature,fin,DECOY,0.04432687532866891
+CNN-BiLSTM,feature,fin,FIN,0.16391587962438683
+CNN-BiLSTM,feature,fin,NORMAL,0.0013333333333333285
+CNN-BiLSTM,feature,fin,NULL,0.23623968298925302
+CNN-BiLSTM,feature,fin,SYN,0.0917252215789581
+CNN-BiLSTM,feature,fin,XMAS,0.13963614159203314
+CNN-BiLSTM,feature,mean_iat,ALL,0.0029237070279667775
+CNN-BiLSTM,feature,mean_iat,CONNECT,0.0014814814814814836
+CNN-BiLSTM,feature,mean_iat,DECOY,0.0021579725833654837
+CNN-BiLSTM,feature,mean_iat,FIN,0.004473304473304469
+CNN-BiLSTM,feature,mean_iat,NORMAL,0.00353429263709637
+CNN-BiLSTM,feature,mean_iat,NULL,0.0
+CNN-BiLSTM,feature,mean_iat,SYN,0.007828799010618595
+CNN-BiLSTM,feature,mean_iat,XMAS,0.000990099009900991
+CNN-BiLSTM,feature,n_dports,ALL,0.006648563350847419
+CNN-BiLSTM,feature,n_dports,CONNECT,0.0022222222222222253
+CNN-BiLSTM,feature,n_dports,DECOY,0.0
+CNN-BiLSTM,feature,n_dports,FIN,0.019256197703256976
+CNN-BiLSTM,feature,n_dports,NORMAL,0.0005714285714285694
+CNN-BiLSTM,feature,n_dports,NULL,0.0
+CNN-BiLSTM,feature,n_dports,SYN,0.024490094959024104
+CNN-BiLSTM,feature,n_dports,XMAS,0.0
+CNN-BiLSTM,feature,n_fin_only,ALL,0.08837055148402886
+CNN-BiLSTM,feature,n_fin_only,CONNECT,0.07832610659439929
+CNN-BiLSTM,feature,n_fin_only,DECOY,6.430868167202508e-05
+CNN-BiLSTM,feature,n_fin_only,FIN,0.33106008188386493
+CNN-BiLSTM,feature,n_fin_only,NORMAL,0.0007408042527651526
+CNN-BiLSTM,feature,n_fin_only,NULL,0.06689302472198415
+CNN-BiLSTM,feature,n_fin_only,SYN,0.1415095342535164
+CNN-BiLSTM,feature,n_fin_only,XMAS,0.0
+CNN-BiLSTM,feature,n_null,ALL,0.12543793284221608
+CNN-BiLSTM,feature,n_null,CONNECT,0.1482232071736565
+CNN-BiLSTM,feature,n_null,DECOY,0.004185915396561952
+CNN-BiLSTM,feature,n_null,FIN,0.02946359057703889
+CNN-BiLSTM,feature,n_null,NORMAL,0.003850491118432469
+CNN-BiLSTM,feature,n_null,NULL,0.4608327182021398
+CNN-BiLSTM,feature,n_null,SYN,0.20869083614566483
+CNN-BiLSTM,feature,n_null,XMAS,0.022818771282018018
+CNN-BiLSTM,feature,n_pkts,ALL,0.0
+CNN-BiLSTM,feature,n_pkts,CONNECT,0.0
+CNN-BiLSTM,feature,n_pkts,DECOY,0.0
+CNN-BiLSTM,feature,n_pkts,FIN,0.0
+CNN-BiLSTM,feature,n_pkts,NORMAL,0.0
+CNN-BiLSTM,feature,n_pkts,NULL,0.0
+CNN-BiLSTM,feature,n_pkts,SYN,0.0
+CNN-BiLSTM,feature,n_pkts,XMAS,0.0
+CNN-BiLSTM,feature,n_sports,ALL,0.13439158555164452
+CNN-BiLSTM,feature,n_sports,CONNECT,0.7277551206018511
+CNN-BiLSTM,feature,n_sports,DECOY,0.04615283630399032
+CNN-BiLSTM,feature,n_sports,FIN,0.014152460919961243
+CNN-BiLSTM,feature,n_sports,NORMAL,0.0005608783168587661
+CNN-BiLSTM,feature,n_sports,NULL,0.006453536025368409
+CNN-BiLSTM,feature,n_sports,SYN,0.1454682468915016
+CNN-BiLSTM,feature,n_sports,XMAS,0.0001980198019801982
+CNN-BiLSTM,feature,n_src_concurrent,ALL,0.19602445314557343
+CNN-BiLSTM,feature,n_src_concurrent,CONNECT,0.0032000000000000028
+CNN-BiLSTM,feature,n_src_concurrent,DECOY,0.5105786459241352
+CNN-BiLSTM,feature,n_src_concurrent,FIN,0.06077029276000545
+CNN-BiLSTM,feature,n_src_concurrent,NORMAL,0.05021658861827477
+CNN-BiLSTM,feature,n_src_concurrent,NULL,0.039612405849951515
+CNN-BiLSTM,feature,n_src_concurrent,SYN,0.668224242974262
+CNN-BiLSTM,feature,n_src_concurrent,XMAS,0.039568995892385155
+CNN-BiLSTM,feature,n_syn_only,ALL,0.09000317103821806
+CNN-BiLSTM,feature,n_syn_only,CONNECT,0.05790895765073282
+CNN-BiLSTM,feature,n_syn_only,DECOY,0.00019292604501607523
+CNN-BiLSTM,feature,n_syn_only,FIN,0.19862642768624586
+CNN-BiLSTM,feature,n_syn_only,NORMAL,0.013172384097905313
+CNN-BiLSTM,feature,n_syn_only,NULL,0.1308691123120172
+CNN-BiLSTM,feature,n_syn_only,SYN,0.07755597763945347
+CNN-BiLSTM,feature,n_syn_only,XMAS,0.15169641183615556
+CNN-BiLSTM,feature,n_xmas,ALL,0.016812780101250556
+CNN-BiLSTM,feature,n_xmas,CONNECT,0.0008000000000000007
+CNN-BiLSTM,feature,n_xmas,DECOY,0.0015546793100808043
+CNN-BiLSTM,feature,n_xmas,FIN,0.027507821409513918
+CNN-BiLSTM,feature,n_xmas,NORMAL,0.0007476635514018692
+CNN-BiLSTM,feature,n_xmas,NULL,0.03991672201073463
+CNN-BiLSTM,feature,n_xmas,SYN,0.028403393769732572
+CNN-BiLSTM,feature,n_xmas,XMAS,0.01875918065729016
+CNN-BiLSTM,feature,pkts_per_s,ALL,0.004922076644590192
+CNN-BiLSTM,feature,pkts_per_s,CONNECT,0.0
+CNN-BiLSTM,feature,pkts_per_s,DECOY,0.0058413896830086616
+CNN-BiLSTM,feature,pkts_per_s,FIN,0.0036950692491929523
+CNN-BiLSTM,feature,pkts_per_s,NORMAL,0.002998689384010471
+CNN-BiLSTM,feature,pkts_per_s,NULL,0.0
+CNN-BiLSTM,feature,pkts_per_s,SYN,0.021919388195919157
+CNN-BiLSTM,feature,pkts_per_s,XMAS,0.0
+CNN-BiLSTM,feature,ports_per_pkt,ALL,0.16524181189379114
+CNN-BiLSTM,feature,ports_per_pkt,CONNECT,0.38548532271955727
+CNN-BiLSTM,feature,ports_per_pkt,DECOY,0.04925247024785515
+CNN-BiLSTM,feature,ports_per_pkt,FIN,0.040489447128257375
+CNN-BiLSTM,feature,ports_per_pkt,NORMAL,0.39683708128153306
+CNN-BiLSTM,feature,ports_per_pkt,NULL,0.02639079517648745
+CNN-BiLSTM,feature,ports_per_pkt,SYN,0.15687220291960594
+CNN-BiLSTM,feature,ports_per_pkt,XMAS,0.10136536378324165
+CNN-BiLSTM,feature,psh,ALL,0.039384155622565795
+CNN-BiLSTM,feature,psh,CONNECT,0.0008000000000000007
+CNN-BiLSTM,feature,psh,DECOY,0.011901752765477336
+CNN-BiLSTM,feature,psh,FIN,0.045598762101286494
+CNN-BiLSTM,feature,psh,NORMAL,0.003139748682919383
+CNN-BiLSTM,feature,psh,NULL,0.07406332436321492
+CNN-BiLSTM,feature,psh,SYN,0.019553397883473343
+CNN-BiLSTM,feature,psh,XMAS,0.1206321035615889
+CNN-BiLSTM,feature,rst,ALL,0.007830796525506325
+CNN-BiLSTM,feature,rst,CONNECT,0.0015407407407407425
+CNN-BiLSTM,feature,rst,DECOY,0.0013554772164874839
+CNN-BiLSTM,feature,rst,FIN,0.011907184363727941
+CNN-BiLSTM,feature,rst,NORMAL,0.0001904761904761898
+CNN-BiLSTM,feature,rst,NULL,0.020499520795307532
+CNN-BiLSTM,feature,rst,SYN,0.01436539344249535
+CNN-BiLSTM,feature,rst,XMAS,0.0049567829293089985
+CNN-BiLSTM,feature,std_iat,ALL,0.005783235209479261
+CNN-BiLSTM,feature,std_iat,CONNECT,0.0
+CNN-BiLSTM,feature,std_iat,DECOY,0.0021160174555898913
+CNN-BiLSTM,feature,std_iat,FIN,0.0002020202020202011
+CNN-BiLSTM,feature,std_iat,NORMAL,0.0025762616001833985
+CNN-BiLSTM,feature,std_iat,NULL,0.012567610383144362
+CNN-BiLSTM,feature,std_iat,SYN,0.021812493552110086
+CNN-BiLSTM,feature,std_iat,XMAS,0.0012082432733069215
+CNN-BiLSTM,feature,syn,ALL,0.1269182825030276
+CNN-BiLSTM,feature,syn,CONNECT,0.4122189256379921
+CNN-BiLSTM,feature,syn,DECOY,0.016725072395064693
+CNN-BiLSTM,feature,syn,FIN,0.16813858508409382
+CNN-BiLSTM,feature,syn,NORMAL,0.0015238095238095184
+CNN-BiLSTM,feature,syn,NULL,0.10897470287342062
+CNN-BiLSTM,feature,syn,SYN,0.1680829010825383
+CNN-BiLSTM,feature,syn,XMAS,0.012763980924274037
+CNN-BiLSTM,feature,urg,ALL,0.02573950935094042
+CNN-BiLSTM,feature,urg,CONNECT,0.00973333333333334
+CNN-BiLSTM,feature,urg,DECOY,0.013641912042372393
+CNN-BiLSTM,feature,urg,FIN,0.028967423793997093
+CNN-BiLSTM,feature,urg,NORMAL,0.009031135218136591
+CNN-BiLSTM,feature,urg,NULL,0.03266397832049038
+CNN-BiLSTM,feature,urg,SYN,0.0329405154847254
+CNN-BiLSTM,feature,urg,XMAS,0.0531982672635279
+CNN-BiLSTM,group,Inter-arrival / rate,ALL,0.003844968823991361
+CNN-BiLSTM,group,Inter-arrival / rate,CONNECT,0.0
+CNN-BiLSTM,group,Inter-arrival / rate,DECOY,0.0017936574540564853
+CNN-BiLSTM,group,Inter-arrival / rate,FIN,0.0028161616161616098
+CNN-BiLSTM,group,Inter-arrival / rate,NORMAL,0.004303575681608765
+CNN-BiLSTM,group,Inter-arrival / rate,NULL,0.003972552549372584
+CNN-BiLSTM,group,Inter-arrival / rate,SYN,0.013038735456839048
+CNN-BiLSTM,group,Inter-arrival / rate,XMAS,0.000990099009900991
+CNN-BiLSTM,group,Packet count,ALL,0.0
+CNN-BiLSTM,group,Packet count,CONNECT,0.0
+CNN-BiLSTM,group,Packet count,DECOY,0.0
+CNN-BiLSTM,group,Packet count,FIN,0.0
+CNN-BiLSTM,group,Packet count,NORMAL,0.0
+CNN-BiLSTM,group,Packet count,NULL,0.0
+CNN-BiLSTM,group,Packet count,SYN,0.0
+CNN-BiLSTM,group,Packet count,XMAS,0.0
+CNN-BiLSTM,group,Packet size,ALL,0.0022606254993126516
+CNN-BiLSTM,group,Packet size,CONNECT,0.007407407407407418
+CNN-BiLSTM,group,Packet size,DECOY,0.00012779552715655118
+CNN-BiLSTM,group,Packet size,FIN,0.0014226371090717272
+CNN-BiLSTM,group,Packet size,NORMAL,0.0033690915103930475
+CNN-BiLSTM,group,Packet size,NULL,0.0016161616161616088
+CNN-BiLSTM,group,Packet size,SYN,0.0008988764044943842
+CNN-BiLSTM,group,Packet size,XMAS,0.0009824089205037012
+CNN-BiLSTM,group,Port diversity,ALL,0.3008301282892379
+CNN-BiLSTM,group,Port diversity,CONNECT,0.82617824015627
+CNN-BiLSTM,group,Port diversity,DECOY,0.07145971014190362
+CNN-BiLSTM,group,Port diversity,FIN,0.06812689998756352
+CNN-BiLSTM,group,Port diversity,NORMAL,0.7713853154577499
+CNN-BiLSTM,group,Port diversity,NULL,0.05986088348097927
+CNN-BiLSTM,group,Port diversity,SYN,0.1883462045033612
+CNN-BiLSTM,group,Port diversity,XMAS,0.12045364429683754
+CNN-BiLSTM,group,Source concurrency,ALL,0.19510632380230158
+CNN-BiLSTM,group,Source concurrency,CONNECT,0.0016000000000000014
+CNN-BiLSTM,group,Source concurrency,DECOY,0.5076703397993697
+CNN-BiLSTM,group,Source concurrency,FIN,0.06363816580175682
+CNN-BiLSTM,group,Source concurrency,NORMAL,0.04741132493465043
+CNN-BiLSTM,group,Source concurrency,NULL,0.03689173429795543
+CNN-BiLSTM,group,Source concurrency,SYN,0.6693747883399245
+CNN-BiLSTM,group,Source concurrency,XMAS,0.03915791344245402
+CNN-BiLSTM,group,TCP flag counts,ALL,0.6226557798012949
+CNN-BiLSTM,group,TCP flag counts,CONNECT,0.7953510847649565
+CNN-BiLSTM,group,TCP flag counts,DECOY,0.2718215940419527
+CNN-BiLSTM,group,TCP flag counts,FIN,0.8493054651419618
+CNN-BiLSTM,group,TCP flag counts,NORMAL,0.08300895712601515
+CNN-BiLSTM,group,TCP flag counts,NULL,0.8613451666030769
+CNN-BiLSTM,group,TCP flag counts,SYN,0.6622825190173931
+CNN-BiLSTM,group,TCP flag counts,XMAS,0.8354756719137086
+CNN-BiLSTM-Attn,feature,ack,ALL,0.005243237260547031
+CNN-BiLSTM-Attn,feature,ack,CONNECT,0.0007407407407407418
+CNN-BiLSTM-Attn,feature,ack,DECOY,0.0
+CNN-BiLSTM-Attn,feature,ack,FIN,0.0006062255710107079
+CNN-BiLSTM-Attn,feature,ack,NORMAL,0.0
+CNN-BiLSTM-Attn,feature,ack,NULL,0.016912769152414946
+CNN-BiLSTM-Attn,feature,ack,SYN,0.01112834201830716
+CNN-BiLSTM-Attn,feature,ack,XMAS,0.00731458334135537
+CNN-BiLSTM-Attn,feature,avg_pkt_size,ALL,0.0022703135212672953
+CNN-BiLSTM-Attn,feature,avg_pkt_size,CONNECT,0.006666666666666677
+CNN-BiLSTM-Attn,feature,avg_pkt_size,DECOY,0.0007655599886497156
+CNN-BiLSTM-Attn,feature,avg_pkt_size,FIN,0.0003960396039603964
+CNN-BiLSTM-Attn,feature,avg_pkt_size,NORMAL,0.00318217562254258
+CNN-BiLSTM-Attn,feature,avg_pkt_size,NULL,0.0
+CNN-BiLSTM-Attn,feature,avg_pkt_size,SYN,0.004881752767051698
+CNN-BiLSTM-Attn,feature,avg_pkt_size,XMAS,0.0
+CNN-BiLSTM-Attn,feature,fin,ALL,0.07762928826070228
+CNN-BiLSTM-Attn,feature,fin,CONNECT,0.315833263945503
+CNN-BiLSTM-Attn,feature,fin,DECOY,0.0238061937070934
+CNN-BiLSTM-Attn,feature,fin,FIN,0.04915795332053784
+CNN-BiLSTM-Attn,feature,fin,NORMAL,0.0
+CNN-BiLSTM-Attn,feature,fin,NULL,0.03505659443614921
+CNN-BiLSTM-Attn,feature,fin,SYN,0.10485853161529193
+CNN-BiLSTM-Attn,feature,fin,XMAS,0.014692480800340652
+CNN-BiLSTM-Attn,feature,mean_iat,ALL,0.0033292557775264895
+CNN-BiLSTM-Attn,feature,mean_iat,CONNECT,0.002962962962962967
+CNN-BiLSTM-Attn,feature,mean_iat,DECOY,0.0011493457601595525
+CNN-BiLSTM-Attn,feature,mean_iat,FIN,0.007836007880190492
+CNN-BiLSTM-Attn,feature,mean_iat,NORMAL,0.007571597043259552
+CNN-BiLSTM-Attn,feature,mean_iat,NULL,0.0004040404040404022
+CNN-BiLSTM-Attn,feature,mean_iat,SYN,0.0033808363920723545
+CNN-BiLSTM-Attn,feature,mean_iat,XMAS,0.0
+CNN-BiLSTM-Attn,feature,n_dports,ALL,-0.0007284144427001538
+CNN-BiLSTM-Attn,feature,n_dports,CONNECT,-0.0040000000000000036
+CNN-BiLSTM-Attn,feature,n_dports,DECOY,0.0
+CNN-BiLSTM-Attn,feature,n_dports,FIN,0.0
+CNN-BiLSTM-Attn,feature,n_dports,NORMAL,0.0
+CNN-BiLSTM-Attn,feature,n_dports,NULL,0.0
+CNN-BiLSTM-Attn,feature,n_dports,SYN,-0.001098901098901095
+CNN-BiLSTM-Attn,feature,n_dports,XMAS,0.0
+CNN-BiLSTM-Attn,feature,n_fin_only,ALL,0.03939448399317527
+CNN-BiLSTM-Attn,feature,n_fin_only,CONNECT,0.11495710840912081
+CNN-BiLSTM-Attn,feature,n_fin_only,DECOY,0.00012861736334405017
+CNN-BiLSTM-Attn,feature,n_fin_only,FIN,0.10298737924477704
+CNN-BiLSTM-Attn,feature,n_fin_only,NORMAL,0.0025963380698868963
+CNN-BiLSTM-Attn,feature,n_fin_only,NULL,0.03135234949474626
+CNN-BiLSTM-Attn,feature,n_fin_only,SYN,0.02235345675649041
+CNN-BiLSTM-Attn,feature,n_fin_only,XMAS,0.0013861386138613874
+CNN-BiLSTM-Attn,feature,n_null,ALL,0.10080556840125206
+CNN-BiLSTM-Attn,feature,n_null,CONNECT,0.06322815754879159
+CNN-BiLSTM-Attn,feature,n_null,DECOY,0.0023167894195953776
+CNN-BiLSTM-Attn,feature,n_null,FIN,0.05127984195824371
+CNN-BiLSTM-Attn,feature,n_null,NORMAL,0.0003603603603603611
+CNN-BiLSTM-Attn,feature,n_null,NULL,0.39700777964925643
+CNN-BiLSTM-Attn,feature,n_null,SYN,0.17897200875298577
+CNN-BiLSTM-Attn,feature,n_null,XMAS,0.0124740411195309
+CNN-BiLSTM-Attn,feature,n_pkts,ALL,0.0
+CNN-BiLSTM-Attn,feature,n_pkts,CONNECT,0.0
+CNN-BiLSTM-Attn,feature,n_pkts,DECOY,0.0
+CNN-BiLSTM-Attn,feature,n_pkts,FIN,0.0
+CNN-BiLSTM-Attn,feature,n_pkts,NORMAL,0.0
+CNN-BiLSTM-Attn,feature,n_pkts,NULL,0.0
+CNN-BiLSTM-Attn,feature,n_pkts,SYN,0.0
+CNN-BiLSTM-Attn,feature,n_pkts,XMAS,0.0
+CNN-BiLSTM-Attn,feature,n_sports,ALL,0.11641537080785062
+CNN-BiLSTM-Attn,feature,n_sports,CONNECT,0.6522696726416151
+CNN-BiLSTM-Attn,feature,n_sports,DECOY,0.012439706817838134
+CNN-BiLSTM-Attn,feature,n_sports,FIN,0.009514717535101924
+CNN-BiLSTM-Attn,feature,n_sports,NORMAL,0.0
+CNN-BiLSTM-Attn,feature,n_sports,NULL,0.0024872490504611977
+CNN-BiLSTM-Attn,feature,n_sports,SYN,0.1381962496099381
+CNN-BiLSTM-Attn,feature,n_sports,XMAS,0.0
+CNN-BiLSTM-Attn,feature,n_src_concurrent,ALL,0.1950304430425387
+CNN-BiLSTM-Attn,feature,n_src_concurrent,CONNECT,0.01040000000000001
+CNN-BiLSTM-Attn,feature,n_src_concurrent,DECOY,0.5270243727461577
+CNN-BiLSTM-Attn,feature,n_src_concurrent,FIN,0.11366138730239721
+CNN-BiLSTM-Attn,feature,n_src_concurrent,NORMAL,0.002631716906946253
+CNN-BiLSTM-Attn,feature,n_src_concurrent,NULL,0.03857171024387948
+CNN-BiLSTM-Attn,feature,n_src_concurrent,SYN,0.6729239140983904
+CNN-BiLSTM-Attn,feature,n_src_concurrent,XMAS,0.0
+CNN-BiLSTM-Attn,feature,n_syn_only,ALL,0.10985578124123889
+CNN-BiLSTM-Attn,feature,n_syn_only,CONNECT,0.18958207613616668
+CNN-BiLSTM-Attn,feature,n_syn_only,DECOY,0.002104153160826825
+CNN-BiLSTM-Attn,feature,n_syn_only,FIN,0.2354362608134136
+CNN-BiLSTM-Attn,feature,n_syn_only,NORMAL,0.001100917431192654
+CNN-BiLSTM-Attn,feature,n_syn_only,NULL,0.1402820046547058
+CNN-BiLSTM-Attn,feature,n_syn_only,SYN,0.0435678924520518
+CNN-BiLSTM-Attn,feature,n_syn_only,XMAS,0.15691716404031472
+CNN-BiLSTM-Attn,feature,n_xmas,ALL,0.018234177052609494
+CNN-BiLSTM-Attn,feature,n_xmas,CONNECT,0.0
+CNN-BiLSTM-Attn,feature,n_xmas,DECOY,0.0007721190747847673
+CNN-BiLSTM-Attn,feature,n_xmas,FIN,0.024542105880552372
+CNN-BiLSTM-Attn,feature,n_xmas,NORMAL,0.000366972477064218
+CNN-BiLSTM-Attn,feature,n_xmas,NULL,0.047512500947145285
+CNN-BiLSTM-Attn,feature,n_xmas,SYN,0.012952578994909808
+CNN-BiLSTM-Attn,feature,n_xmas,XMAS,0.04149296199381006
+CNN-BiLSTM-Attn,feature,pkts_per_s,ALL,0.009333582159948367
+CNN-BiLSTM-Attn,feature,pkts_per_s,CONNECT,0.0022222222222222253
+CNN-BiLSTM-Attn,feature,pkts_per_s,DECOY,0.011997006672260115
+CNN-BiLSTM-Attn,feature,pkts_per_s,FIN,0.011463007414774705
+CNN-BiLSTM-Attn,feature,pkts_per_s,NORMAL,0.004144948223915887
+CNN-BiLSTM-Attn,feature,pkts_per_s,NULL,0.0
+CNN-BiLSTM-Attn,feature,pkts_per_s,SYN,0.03550789058646566
+CNN-BiLSTM-Attn,feature,pkts_per_s,XMAS,0.0
+CNN-BiLSTM-Attn,feature,ports_per_pkt,ALL,0.17202022413120002
+CNN-BiLSTM-Attn,feature,ports_per_pkt,CONNECT,0.49307228670202513
+CNN-BiLSTM-Attn,feature,ports_per_pkt,DECOY,0.05519701347374617
+CNN-BiLSTM-Attn,feature,ports_per_pkt,FIN,0.041989011463365346
+CNN-BiLSTM-Attn,feature,ports_per_pkt,NORMAL,0.4105015782343903
+CNN-BiLSTM-Attn,feature,ports_per_pkt,NULL,0.0018599656357388271
+CNN-BiLSTM-Attn,feature,ports_per_pkt,SYN,0.17856302257925993
+CNN-BiLSTM-Attn,feature,ports_per_pkt,XMAS,0.022958690829874093
+CNN-BiLSTM-Attn,feature,psh,ALL,0.013310936656327618
+CNN-BiLSTM-Attn,feature,psh,CONNECT,0.0007407407407407418
+CNN-BiLSTM-Attn,feature,psh,DECOY,0.0
+CNN-BiLSTM-Attn,feature,psh,FIN,0.0278959664026359
+CNN-BiLSTM-Attn,feature,psh,NORMAL,0.0
+CNN-BiLSTM-Attn,feature,psh,NULL,0.017310640332439627
+CNN-BiLSTM-Attn,feature,psh,SYN,0.012329803217155344
+CNN-BiLSTM-Attn,feature,psh,XMAS,0.03489940590132173
+CNN-BiLSTM-Attn,feature,rst,ALL,0.0029938511344029207
+CNN-BiLSTM-Attn,feature,rst,CONNECT,-0.0016000000000000014
+CNN-BiLSTM-Attn,feature,rst,DECOY,0.0
+CNN-BiLSTM-Attn,feature,rst,FIN,0.00562101209415504
+CNN-BiLSTM-Attn,feature,rst,NORMAL,0.0
+CNN-BiLSTM-Attn,feature,rst,NULL,0.005818421842184207
+CNN-BiLSTM-Attn,feature,rst,SYN,0.007476637229058783
+CNN-BiLSTM-Attn,feature,rst,XMAS,0.0036408867754221344
+CNN-BiLSTM-Attn,feature,std_iat,ALL,0.0007978725857768553
+CNN-BiLSTM-Attn,feature,std_iat,CONNECT,0.0008000000000000007
+CNN-BiLSTM-Attn,feature,std_iat,DECOY,0.0008294538262589458
+CNN-BiLSTM-Attn,feature,std_iat,FIN,0.0002020202020202011
+CNN-BiLSTM-Attn,feature,std_iat,NORMAL,0.00037739207832665717
+CNN-BiLSTM-Attn,feature,std_iat,NULL,0.0
+CNN-BiLSTM-Attn,feature,std_iat,SYN,0.003376241993832081
+CNN-BiLSTM-Attn,feature,std_iat,XMAS,0.0
+CNN-BiLSTM-Attn,feature,syn,ALL,0.10996626567428494
+CNN-BiLSTM-Attn,feature,syn,CONNECT,0.4480964063646817
+CNN-BiLSTM-Attn,feature,syn,DECOY,0.00038297958934494945
+CNN-BiLSTM-Attn,feature,syn,FIN,0.0753708198113376
+CNN-BiLSTM-Attn,feature,syn,NORMAL,0.001322652425456161
+CNN-BiLSTM-Attn,feature,syn,NULL,0.021415337548082662
+CNN-BiLSTM-Attn,feature,syn,SYN,0.1596562778386502
+CNN-BiLSTM-Attn,feature,syn,XMAS,0.06351938614244132
+CNN-BiLSTM-Attn,feature,urg,ALL,0.013305771240269678
+CNN-BiLSTM-Attn,feature,urg,CONNECT,0.0008000000000000007
+CNN-BiLSTM-Attn,feature,urg,DECOY,0.002449965408656185
+CNN-BiLSTM-Attn,feature,urg,FIN,0.01330266711344626
+CNN-BiLSTM-Attn,feature,urg,NORMAL,0.0001869158878504673
+CNN-BiLSTM-Attn,feature,urg,NULL,0.031618629389090915
+CNN-BiLSTM-Attn,feature,urg,SYN,0.02870164206422912
+CNN-BiLSTM-Attn,feature,urg,XMAS,0.016080578818614768
+CNN-BiLSTM-Attn,group,Inter-arrival / rate,ALL,0.00345898311099659
+CNN-BiLSTM-Attn,group,Inter-arrival / rate,CONNECT,0.00878306878306879
+CNN-BiLSTM-Attn,group,Inter-arrival / rate,DECOY,0.0012161186333489015
+CNN-BiLSTM-Attn,group,Inter-arrival / rate,FIN,0.002020202020202011
+CNN-BiLSTM-Attn,group,Inter-arrival / rate,NORMAL,0.0048820894730180345
+CNN-BiLSTM-Attn,group,Inter-arrival / rate,NULL,0.0004040404040404022
+CNN-BiLSTM-Attn,group,Inter-arrival / rate,SYN,0.006907362463297981
+CNN-BiLSTM-Attn,group,Inter-arrival / rate,XMAS,0.0
+CNN-BiLSTM-Attn,group,Packet count,ALL,0.0
+CNN-BiLSTM-Attn,group,Packet count,CONNECT,0.0
+CNN-BiLSTM-Attn,group,Packet count,DECOY,0.0
+CNN-BiLSTM-Attn,group,Packet count,FIN,0.0
+CNN-BiLSTM-Attn,group,Packet count,NORMAL,0.0
+CNN-BiLSTM-Attn,group,Packet count,NULL,0.0
+CNN-BiLSTM-Attn,group,Packet count,SYN,0.0
+CNN-BiLSTM-Attn,group,Packet count,XMAS,0.0
+CNN-BiLSTM-Attn,group,Packet size,ALL,0.001959505908698789
+CNN-BiLSTM-Attn,group,Packet size,CONNECT,0.005185185185185193
+CNN-BiLSTM-Attn,group,Packet size,DECOY,0.0007016544229869193
+CNN-BiLSTM-Attn,group,Packet size,FIN,0.0001980198019801982
+CNN-BiLSTM-Attn,group,Packet size,NORMAL,0.0029847094801223094
+CNN-BiLSTM-Attn,group,Packet size,NULL,0.0
+CNN-BiLSTM-Attn,group,Packet size,SYN,0.004646972470616835
+CNN-BiLSTM-Attn,group,Packet size,XMAS,0.0
+CNN-BiLSTM-Attn,group,Port diversity,ALL,0.2648656044817335
+CNN-BiLSTM-Attn,group,Port diversity,CONNECT,0.7844167838044591
+CNN-BiLSTM-Attn,group,Port diversity,DECOY,0.07243401575347791
+CNN-BiLSTM-Attn,group,Port diversity,FIN,0.07647078002502332
+CNN-BiLSTM-Attn,group,Port diversity,NORMAL,0.6846352887566478
+CNN-BiLSTM-Attn,group,Port diversity,NULL,0.0574465981219686
+CNN-BiLSTM-Attn,group,Port diversity,SYN,0.13565224507156173
+CNN-BiLSTM-Attn,group,Port diversity,XMAS,0.043003519838996265
+CNN-BiLSTM-Attn,group,Source concurrency,ALL,0.19790456770699644
+CNN-BiLSTM-Attn,group,Source concurrency,CONNECT,0.013600000000000011
+CNN-BiLSTM-Attn,group,Source concurrency,DECOY,0.531381806814896
+CNN-BiLSTM-Attn,group,Source concurrency,FIN,0.11324166501921237
+CNN-BiLSTM-Attn,group,Source concurrency,NORMAL,0.0030442920993379616
+CNN-BiLSTM-Attn,group,Source concurrency,NULL,0.045261347785239686
+CNN-BiLSTM-Attn,group,Source concurrency,SYN,0.6788028622302886
+CNN-BiLSTM-Attn,group,Source concurrency,XMAS,0.0
+CNN-BiLSTM-Attn,group,TCP flag counts,ALL,0.6154912487380949
+CNN-BiLSTM-Attn,group,TCP flag counts,CONNECT,0.7798379361053438
+CNN-BiLSTM-Attn,group,TCP flag counts,DECOY,0.20310228858435836
+CNN-BiLSTM-Attn,group,TCP flag counts,FIN,0.8574217385879193
+CNN-BiLSTM-Attn,group,TCP flag counts,NORMAL,0.06180004192865697
+CNN-BiLSTM-Attn,group,TCP flag counts,NULL,0.8675366443554934
+CNN-BiLSTM-Attn,group,TCP flag counts,SYN,0.6730900592046589
+CNN-BiLSTM-Attn,group,TCP flag counts,XMAS,0.8656500324002337
+RF,feature,ack,ALL,0.0001877468970522744
+RF,feature,ack,CONNECT,-0.0008000000000000007
+RF,feature,ack,DECOY,0.0
+RF,feature,ack,FIN,0.0
+RF,feature,ack,NORMAL,0.0011218872870248963
+RF,feature,ack,NULL,0.0012121212121212065
+RF,feature,ack,SYN,-0.000219780219780219
+RF,feature,ack,XMAS,0.0
+RF,feature,avg_pkt_size,ALL,0.0
+RF,feature,avg_pkt_size,CONNECT,0.0
+RF,feature,avg_pkt_size,DECOY,0.0
+RF,feature,avg_pkt_size,FIN,0.0
+RF,feature,avg_pkt_size,NORMAL,0.0
+RF,feature,avg_pkt_size,NULL,0.0
+RF,feature,avg_pkt_size,SYN,0.0
+RF,feature,avg_pkt_size,XMAS,0.0
+RF,feature,fin,ALL,0.0
+RF,feature,fin,CONNECT,0.0
+RF,feature,fin,DECOY,0.0
+RF,feature,fin,FIN,0.0
+RF,feature,fin,NORMAL,0.0
+RF,feature,fin,NULL,0.0
+RF,feature,fin,SYN,0.0
+RF,feature,fin,XMAS,0.0
+RF,feature,mean_iat,ALL,0.0
+RF,feature,mean_iat,CONNECT,0.0
+RF,feature,mean_iat,DECOY,0.0
+RF,feature,mean_iat,FIN,0.0
+RF,feature,mean_iat,NORMAL,0.0
+RF,feature,mean_iat,NULL,0.0
+RF,feature,mean_iat,SYN,0.0
+RF,feature,mean_iat,XMAS,0.0
+RF,feature,n_dports,ALL,-4.856096284667692e-05
+RF,feature,n_dports,CONNECT,-0.0002666666666666669
+RF,feature,n_dports,DECOY,0.0
+RF,feature,n_dports,FIN,0.0
+RF,feature,n_dports,NORMAL,0.0
+RF,feature,n_dports,NULL,0.0
+RF,feature,n_dports,SYN,-7.3260073260073e-05
+RF,feature,n_dports,XMAS,0.0
+RF,feature,n_fin_only,ALL,0.0001112374858530596
+RF,feature,n_fin_only,CONNECT,0.0
+RF,feature,n_fin_only,DECOY,0.0
+RF,feature,n_fin_only,FIN,0.0004000400040003993
+RF,feature,n_fin_only,NORMAL,0.0003786223969710194
+RF,feature,n_fin_only,NULL,0.0
+RF,feature,n_fin_only,SYN,0.0
+RF,feature,n_fin_only,XMAS,0.0
+RF,feature,n_null,ALL,0.0002508525508510891
+RF,feature,n_null,CONNECT,0.0
+RF,feature,n_null,DECOY,0.0
+RF,feature,n_null,FIN,0.0
+RF,feature,n_null,NORMAL,0.0003739624290082988
+RF,feature,n_null,NULL,0.0010774410774410726
+RF,feature,n_null,SYN,0.0003045643495081718
+RF,feature,n_null,XMAS,0.0
+RF,feature,n_pkts,ALL,0.0
+RF,feature,n_pkts,CONNECT,0.0
+RF,feature,n_pkts,DECOY,0.0
+RF,feature,n_pkts,FIN,0.0
+RF,feature,n_pkts,NORMAL,0.0
+RF,feature,n_pkts,NULL,0.0
+RF,feature,n_pkts,SYN,0.0
+RF,feature,n_pkts,XMAS,0.0
+RF,feature,n_sports,ALL,0.12213046900217646
+RF,feature,n_sports,CONNECT,0.7173286747354904
+RF,feature,n_sports,DECOY,0.0
+RF,feature,n_sports,FIN,0.0
+RF,feature,n_sports,NORMAL,0.0001904761904761898
+RF,feature,n_sports,NULL,0.0
+RF,feature,n_sports,SYN,0.1373941320892686
+RF,feature,n_sports,XMAS,0.0
+RF,feature,n_src_concurrent,ALL,0.16697087436318067
+RF,feature,n_src_concurrent,CONNECT,0.004533333333333337
+RF,feature,n_src_concurrent,DECOY,0.4959198426632315
+RF,feature,n_src_concurrent,FIN,0.0
+RF,feature,n_src_concurrent,NORMAL,0.0005644386194844886
+RF,feature,n_src_concurrent,NULL,0.0
+RF,feature,n_src_concurrent,SYN,0.6677785059262153
+RF,feature,n_src_concurrent,XMAS,0.0
+RF,feature,n_syn_only,ALL,0.0
+RF,feature,n_syn_only,CONNECT,0.0
+RF,feature,n_syn_only,DECOY,0.0
+RF,feature,n_syn_only,FIN,0.0
+RF,feature,n_syn_only,NORMAL,0.0
+RF,feature,n_syn_only,NULL,0.0
+RF,feature,n_syn_only,SYN,0.0
+RF,feature,n_syn_only,XMAS,0.0
+RF,feature,n_xmas,ALL,0.0
+RF,feature,n_xmas,CONNECT,0.0
+RF,feature,n_xmas,DECOY,0.0
+RF,feature,n_xmas,FIN,0.0
+RF,feature,n_xmas,NORMAL,0.0
+RF,feature,n_xmas,NULL,0.0
+RF,feature,n_xmas,SYN,0.0
+RF,feature,n_xmas,XMAS,0.0
+RF,feature,pkts_per_s,ALL,0.0
+RF,feature,pkts_per_s,CONNECT,0.0
+RF,feature,pkts_per_s,DECOY,0.0
+RF,feature,pkts_per_s,FIN,0.0
+RF,feature,pkts_per_s,NORMAL,0.0
+RF,feature,pkts_per_s,NULL,0.0
+RF,feature,pkts_per_s,SYN,0.0
+RF,feature,pkts_per_s,XMAS,0.0
+RF,feature,ports_per_pkt,ALL,0.0008221675199419366
+RF,feature,ports_per_pkt,CONNECT,0.0022222222222222253
+RF,feature,ports_per_pkt,DECOY,0.0
+RF,feature,ports_per_pkt,FIN,0.0
+RF,feature,ports_per_pkt,NORMAL,0.002203909088329903
+RF,feature,ports_per_pkt,NULL,0.0015488215488215417
+RF,feature,ports_per_pkt,SYN,-0.000219780219780219
+RF,feature,ports_per_pkt,XMAS,0.0
+RF,feature,psh,ALL,0.000399092970521544
+RF,feature,psh,CONNECT,0.0022222222222222253
+RF,feature,psh,DECOY,0.0
+RF,feature,psh,FIN,0.0
+RF,feature,psh,NORMAL,0.0005714285714285694
+RF,feature,psh,NULL,0.0
+RF,feature,psh,SYN,0.0
+RF,feature,psh,XMAS,0.0
+RF,feature,rst,ALL,0.0
+RF,feature,rst,CONNECT,0.0
+RF,feature,rst,DECOY,0.0
+RF,feature,rst,FIN,0.0
+RF,feature,rst,NORMAL,0.0
+RF,feature,rst,NULL,0.0
+RF,feature,rst,SYN,0.0
+RF,feature,rst,XMAS,0.0
+RF,feature,std_iat,ALL,0.0
+RF,feature,std_iat,CONNECT,0.0
+RF,feature,std_iat,DECOY,0.0
+RF,feature,std_iat,FIN,0.0
+RF,feature,std_iat,NORMAL,0.0
+RF,feature,std_iat,NULL,0.0
+RF,feature,std_iat,SYN,0.0
+RF,feature,std_iat,XMAS,0.0
+RF,feature,syn,ALL,0.0
+RF,feature,syn,CONNECT,0.0
+RF,feature,syn,DECOY,0.0
+RF,feature,syn,FIN,0.0
+RF,feature,syn,NORMAL,0.0
+RF,feature,syn,NULL,0.0
+RF,feature,syn,SYN,0.0
+RF,feature,syn,XMAS,0.0
+RF,feature,urg,ALL,0.0
+RF,feature,urg,CONNECT,0.0
+RF,feature,urg,DECOY,0.0
+RF,feature,urg,FIN,0.0
+RF,feature,urg,NORMAL,0.0
+RF,feature,urg,NULL,0.0
+RF,feature,urg,SYN,0.0
+RF,feature,urg,XMAS,0.0
+RF,group,Inter-arrival / rate,ALL,0.0
+RF,group,Inter-arrival / rate,CONNECT,0.0
+RF,group,Inter-arrival / rate,DECOY,0.0
+RF,group,Inter-arrival / rate,FIN,0.0
+RF,group,Inter-arrival / rate,NORMAL,0.0
+RF,group,Inter-arrival / rate,NULL,0.0
+RF,group,Inter-arrival / rate,SYN,0.0
+RF,group,Inter-arrival / rate,XMAS,0.0
+RF,group,Packet count,ALL,0.0
+RF,group,Packet count,CONNECT,0.0
+RF,group,Packet count,DECOY,0.0
+RF,group,Packet count,FIN,0.0
+RF,group,Packet count,NORMAL,0.0
+RF,group,Packet count,NULL,0.0
+RF,group,Packet count,SYN,0.0
+RF,group,Packet count,XMAS,0.0
+RF,group,Packet size,ALL,0.0
+RF,group,Packet size,CONNECT,0.0
+RF,group,Packet size,DECOY,0.0
+RF,group,Packet size,FIN,0.0
+RF,group,Packet size,NORMAL,0.0
+RF,group,Packet size,NULL,0.0
+RF,group,Packet size,SYN,0.0
+RF,group,Packet size,XMAS,0.0
+RF,group,Port diversity,ALL,0.1279170654861698
+RF,group,Port diversity,CONNECT,0.7479202994093065
+RF,group,Port diversity,DECOY,0.0
+RF,group,Port diversity,FIN,0.0005940594059405946
+RF,group,Port diversity,NORMAL,0.004875787856398568
+RF,group,Port diversity,NULL,0.0016161616161616088
+RF,group,Port diversity,SYN,0.14041315011538127
+RF,group,Port diversity,XMAS,0.0
+RF,group,Source concurrency,ALL,0.16701858378051457
+RF,group,Source concurrency,CONNECT,0.005066666666666672
+RF,group,Source concurrency,DECOY,0.49508800501635264
+RF,group,Source concurrency,FIN,0.0
+RF,group,Source concurrency,NORMAL,0.0006232707150138313
+RF,group,Source concurrency,NULL,0.0
+RF,group,Source concurrency,SYN,0.6683521440655686
+RF,group,Source concurrency,XMAS,0.0
+RF,group,TCP flag counts,ALL,0.7286431765168309
+RF,group,TCP flag counts,CONNECT,0.705234003442028
+RF,group,TCP flag counts,DECOY,0.22743228750375294
+RF,group,TCP flag counts,FIN,0.8836068700747627
+RF,group,TCP flag counts,NORMAL,0.8384175188229418
+RF,group,TCP flag counts,NULL,0.8817948189376762
+RF,group,TCP flag counts,SYN,0.6828742531765233
+RF,group,TCP flag counts,XMAS,0.8811424836601308

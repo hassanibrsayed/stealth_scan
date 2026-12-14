@@ -1,0 +1,28 @@
+full-data tree: depth 7 leaves 9 train acc 1.0
+|--- n_src_concurrent <= 3.500
+|   |--- r_ack <= 0.383
+|   |   |--- r_n_null <= 0.500
+|   |   |   |--- r_n_fin_only <= 0.500
+|   |   |   |   |--- r_n_xmas <= 0.500
+|   |   |   |   |   |--- r_n_sports <= 0.653
+|   |   |   |   |   |   |--- r_n_sports <= 0.001
+|   |   |   |   |   |   |   |--- class: SYN
+|   |   |   |   |   |   |--- r_n_sports >  0.001
+|   |   |   |   |   |   |   |--- class: SYN
+|   |   |   |   |   |--- r_n_sports >  0.653
+|   |   |   |   |   |   |--- avg_pkt_size <= 66.333
+|   |   |   |   |   |   |   |--- class: SYN
+|   |   |   |   |   |   |--- avg_pkt_size >  66.333
+|   |   |   |   |   |   |   |--- class: CONNECT
+|   |   |   |   |--- r_n_xmas >  0.500
+|   |   |   |   |   |--- class: XMAS
+|   |   |   |--- r_n_fin_only >  0.500
+|   |   |   |   |--- class: FIN
+|   |   |--- r_n_null >  0.500
+|   |   |   |--- class: NULL
+|   |--- r_ack >  0.383
+|   |   |--- class: NORMAL
+|--- n_src_concurrent >  3.500
+|   |--- class: DECOY
+
+duplicate feature vectors with conflicting labels: 0

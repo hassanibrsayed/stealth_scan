@@ -1,0 +1,93 @@
+== n_src_concurrent by class and file
+n_src_concurrent    1    6
+file    label             
+batch_c BUSY       42    0
+        CONNECT    16    0
+        DECOY       0   96
+        FIN        98    0
+        NULL       98    0
+        SYN        90    0
+        XMAS       98    0
+extra   BUSY       60    0
+        CONNECT    65    0
+hard    BUSY       21    0
+        FIN        55    0
+        NULL       55    0
+        SYN        45    0
+        XMAS       55    0
+hard_b  BUSY       22    0
+        FIN        55    0
+        NULL       55    0
+        SYN        45    0
+        XMAS       55    0
+main    DECOY       0  780
+        FIN       137    0
+        NORMAL    164    0
+        NULL      135    0
+        SYN       135    0
+        XMAS      141    0
+DECOY always 6: {6} | others: {1}
+
+== extra composition (Table 3 note)
+label
+CONNECT    65
+BUSY       60
+
+== windows per capture, scan classes, by file/timing
+main
+       captures               windows               mean_w               
+label       FIN NULL SYN XMAS     FIN NULL SYN XMAS    FIN NULL  SYN XMAS
+timing                                                                   
+T1            5    5   5    5      27   25  29   27    5.4  5.0  5.8  5.4
+T2           20   20  20   20      30   30  26   34    1.5  1.5  1.3  1.7
+T3           40   40  40   40      40   40  40   40    1.0  1.0  1.0  1.0
+T4           40   40  40   40      40   40  40   40    1.0  1.0  1.0  1.0
+hard
+       captures               windows               mean_w               
+label       FIN NULL SYN XMAS     FIN NULL SYN XMAS    FIN NULL  SYN XMAS
+timing                                                                   
+T5            5    5   5    5      10   10  10   10    2.0  2.0  2.0  2.0
+T6            5    5   5    5      20   20  15   20    4.0  4.0  3.0  4.0
+T7            5    5   5    5      15   15  10   15    3.0  3.0  2.0  3.0
+T8            5    5   5    5       5    5   5    5    1.0  1.0  1.0  1.0
+T9            5    5   5    5       5    5   5    5    1.0  1.0  1.0  1.0
+hard_b
+       captures               windows               mean_w               
+label       FIN NULL SYN XMAS     FIN NULL SYN XMAS    FIN NULL  SYN XMAS
+timing                                                                   
+T5            5    5   5    5      10   10  10   10    2.0  2.0  2.0  2.0
+T6            5    5   5    5      20   20  15   20    4.0  4.0  3.0  4.0
+T7            5    5   5    5      15   15  10   15    3.0  3.0  2.0  3.0
+T8            5    5   5    5       5    5   5    5    1.0  1.0  1.0  1.0
+T9            5    5   5    5       5    5   5    5    1.0  1.0  1.0  1.0
+
+== batch C: windows per capture, T5, by ports
+       captures  windows  win_per_cap  pkts_per_cap
+ports                                              
+3.0           8        8          1.0          5.00
+5.0           8        8          1.0          7.00
+10.0          8        8          1.0         12.75
+16.0          8       16          2.0         19.00
+median packets per window by ports: {3.0: 5.0, 5.0: 7.0, 10.0: 13.0, 16.0: 9.5}
+share of captures with a single window: {3.0: 1.0, 5.0: 1.0, 10.0: 1.0, 16.0: 0.0}
+
+== refused-only vs connect (batch C)
+refused-only windows 20 captures 10
+   n_pkts {'min': 3.0, '10%': 4.0, '50%': 5.0, '90%': 6.0, 'max': 7.0}
+   n_dports {'min': 1.0, '10%': 2.0, '50%': 2.0, '90%': 2.0, 'max': 2.0}
+   ports_per_pkt {'min': 0.286, '10%': 0.333, '50%': 0.4, '90%': 0.5, 'max': 0.5}
+connect scans (all batch C) windows 16 captures 16
+   n_pkts {'min': 7.0, '10%': 7.0, '50%': 11.5, '90%': 20.0, 'max': 20.0}
+   n_dports {'min': 3.0, '10%': 3.0, '50%': 7.5, '90%': 16.0, 'max': 16.0}
+   ports_per_pkt {'min': 0.429, '10%': 0.429, '50%': 0.635, '90%': 0.8, 'max': 0.8}
+mixed BUSY windows 22 captures 10
+   n_pkts {'min': 8.0, '10%': 620.1, '50%': 762.5, '90%': 828.7, 'max': 905.0}
+   n_dports {'min': 2.0, '10%': 7.1, '50%': 11.0, '90%': 12.0, 'max': 14.0}
+   ports_per_pkt {'min': 0.009, '10%': 0.011, '50%': 0.015, '90%': 0.018, 'max': 0.333}
+       n  ppp_med  ppp_min  ppp_max   npk   ndp
+ports                                          
+3      4    0.429    0.429    0.429   7.0   3.0
+5      4    0.556    0.556    0.556   9.0   5.0
+10     4    0.714    0.714    0.714  14.0  10.0
+16     4    0.800    0.800    0.800  20.0  16.0
+overlap: refused ports_per_pkt max = 0.5 | connect min = 0.429

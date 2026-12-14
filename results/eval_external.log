@@ -1,0 +1,121 @@
+done count19 T3+T4 DT
+done count19 T3+T4 RF
+done count19 T3+T4 MLP
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796053530.301250     496 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796053530.738599     496 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796053532.918197     496 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+done count19 T3+T4 CNN-BiLSTM
+done count19 T3+T4 CNN-BiLSTM-Attn
+done count19 all_earlier DT
+done count19 all_earlier RF
+done count19 all_earlier MLP
+done count19 all_earlier CNN-BiLSTM
+done count19 all_earlier CNN-BiLSTM-Attn
+done count19 all_own DT
+done count19 all_own RF
+done count19 all_own MLP
+done count19 all_own CNN-BiLSTM
+done count19 all_own CNN-BiLSTM-Attn
+done scalefree14 T3+T4 DT
+done scalefree14 T3+T4 RF
+done scalefree14 T3+T4 MLP
+done scalefree14 T3+T4 CNN-BiLSTM
+done scalefree14 T3+T4 CNN-BiLSTM-Attn
+done scalefree14 all_earlier DT
+done scalefree14 all_earlier RF
+done scalefree14 all_earlier MLP
+done scalefree14 all_earlier CNN-BiLSTM
+done scalefree14 all_earlier CNN-BiLSTM-Attn
+done scalefree14 all_own DT
+done scalefree14 all_own RF
+done scalefree14 all_own MLP
+done scalefree14 all_own CNN-BiLSTM
+done scalefree14 all_own CNN-BiLSTM-Attn
+
+=== windows by class and tool ===
+                          windows  sources  packets_median  concurrent_max
+cls          tool                                                         
+CONNECT      nmap               2        1          2377.5               1
+             unicornscan        4        1           700.0               1
+FIN          hping3            35        1            30.0               1
+             nmap               2        1          2679.5               1
+             unicornscan       43        1            17.0               1
+NULL         hping3            35        1            30.0               1
+             nmap               2        1          2728.5               1
+             unicornscan        5        1           338.0               1
+OOV_ACK      hping3            34        1            30.0               1
+             nmap               1        1          4308.0               1
+             unicornscan       23        1            18.0               1
+OOV_FULLXMAS unicornscan       23        1            17.0               1
+OOV_MAIMON   nmap               2        1          3184.0               1
+OOV_WINDOW   nmap               2        1          3741.5               1
+SYN          hping3            34        1            30.0               1
+             nmap               2        1          2105.5               1
+             unicornscan        2        1           682.0               1
+XMAS         hping3            34        1            30.0               1
+             nmap               2        1          2131.5               1
+             unicornscan        3        1           676.0               1
+
+=== summary (share of windows, mean over seeds) ===
+                                         correct_all  flagged_all  correct_no_hping_null  oov_flagged  correct_nmap  correct_unicornscan  correct_hping3
+train       features    method                                                                                                                          
+T3+T4       count19     CNN-BiLSTM             0.441        0.982                  0.531        0.965         0.733                0.281           0.486
+                        CNN-BiLSTM-Attn        0.611        0.992                  0.669        0.980         0.867                0.643           0.580
+                        DT                     0.437        0.946                  0.459        0.988         0.833                0.018           0.582
+                        MLP                    0.112        0.985                  0.135        0.902         1.000                0.228           0.000
+                        RF                     0.802        0.984                  0.767        0.941         0.933                0.912           0.746
+            scalefree14 CNN-BiLSTM             0.420        0.798                  0.437        0.298         1.000                0.123           0.500
+                        CNN-BiLSTM-Attn        0.680        0.990                  0.614        0.290         1.000                0.649           0.669
+                        DT                     0.628        1.000                  0.688        0.000         1.000                0.070           0.831
+                        MLP                    0.637        1.000                  0.769        0.000         1.000                0.906           0.500
+                        RF                     0.836        0.997                  0.802        0.282         1.000                0.953           0.775
+all_earlier count19     CNN-BiLSTM             0.704        0.987                  0.775        0.973         0.833                0.924           0.604
+                        CNN-BiLSTM-Attn        0.639        0.995                  0.765        0.976         0.933                0.906           0.507
+                        DT                     0.452        0.984                  0.545        0.953         0.567                0.912           0.254
+                        MLP                    0.660        1.000                  0.792        0.945         1.000                0.965           0.510
+                        RF                     0.761        1.000                  0.847        0.941         0.967                0.965           0.662
+            scalefree14 CNN-BiLSTM             0.917        1.000                  0.900        0.784         0.900                0.719           1.000
+                        CNN-BiLSTM-Attn        0.985        1.000                  0.982        0.639         0.900                0.965           1.000
+                        DT                     0.820        1.000                  0.988        0.000         1.000                0.965           0.746
+                        MLP                    0.933        1.000                  0.988        0.271         1.000                0.965           0.915
+                        RF                     0.990        1.000                  0.988        0.275         1.000                0.965           1.000
+all_own     count19     CNN-BiLSTM             0.621        0.972                  0.747        0.980         0.767                0.883           0.502
+                        CNN-BiLSTM-Attn        0.400        0.989                  0.476        0.973         0.867                0.444           0.348
+                        DT                     0.644        0.990                  0.776        0.953         0.800                0.965           0.500
+                        MLP                    0.654        1.000                  0.788        0.816         1.000                0.965           0.500
+                        RF                     0.865        0.992                  0.837        0.659         0.833                0.965           0.826
+            scalefree14 CNN-BiLSTM             0.969        0.969                  0.963        0.725         0.900                0.906           1.000
+                        CNN-BiLSTM-Attn        0.971        0.971                  0.965        0.773         0.900                0.912           1.000
+                        DT                     0.795        0.966                  0.959        0.953         0.800                0.912           0.746
+                        MLP                    0.971        0.971                  0.965        0.498         0.900                0.912           1.000
+                        RF                     0.990        1.000                  0.988        0.282         1.000                0.965           1.000
+none        -           rules                  0.820        0.829                  0.988        0.271         1.000                0.965           0.746
+
+=== rules: predictions by class ===
+pred                      CONNECT  FIN  NORMAL  NULL  SYN  XMAS
+cls          tool                                              
+CONNECT      nmap               2    0       0     0    0     0
+             unicornscan        4    0       0     0    0     0
+FIN          hping3             0   35       0     0    0     0
+             nmap               0    2       0     0    0     0
+             unicornscan        0   43       0     0    0     0
+NULL         hping3             0    0      35     0    0     0
+             nmap               0    0       0     2    0     0
+             unicornscan        0    0       0     5    0     0
+OOV_ACK      hping3             0    0      34     0    0     0
+             nmap               0    0       1     0    0     0
+             unicornscan        0    0      23     0    0     0
+OOV_FULLXMAS unicornscan        0    0       0     0    0    23
+OOV_MAIMON   nmap               0    0       2     0    0     0
+OOV_WINDOW   nmap               0    0       2     0    0     0
+SYN          hping3             0    0       0     0   34     0
+             nmap               0    0       0     0    2     0
+             unicornscan        2    0       0     0    0     0
+XMAS         hping3             0    0       0     0    0    34
+             nmap               0    0       0     0    0     2
+             unicornscan        0    0       0     0    0     3
+DONE
+EXIT 0

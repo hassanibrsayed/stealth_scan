@@ -1,0 +1,16 @@
+train,features,method,metric,estimate,lo,hi,interval
+none,-,rules,macro_f1,0.8637434627030004,0.8422077922077922,0.8812744633178069,cluster bootstrap
+none,-,rules,cap_detect,0.9765625,0.9609375,0.9921875,cluster bootstrap
+none,-,rules,cap_identify,0.9765625,0.9609375,0.9921875,cluster bootstrap
+none,-,rules,cap_fa_benign_mixed,0.0,0.0,0.3084971078187607,Clopper-Pearson over 10 captures
+none,-,rules,cap_fa_benign_refused,1.0,0.6915028921812392,1.0,Clopper-Pearson over 10 captures
+T3+T4,count19,DT,macro_f1,0.5882963115906513,0.5601256265493892,0.6161291790533924,cluster bootstrap
+T3+T4,count19,DT,cap_detect,0.96875,0.953125,0.984375,cluster bootstrap
+T3+T4,count19,DT,cap_identify,0.6510416666666666,0.6302083333333334,0.671875,cluster bootstrap
+T3+T4,count19,DT,cap_fa_benign_mixed,0.0,0.0,0.3084971078187607,Clopper-Pearson over 10 captures
+T3+T4,count19,DT,cap_fa_benign_refused,0.0,0.0,0.3084971078187607,Clopper-Pearson over 10 captures
+T3+T4,count19,RF,macro_f1,0.6511106512599906,0.6263270340104621,0.6763372422281895,cluster bootstrap
+T3+T4,count19,RF,cap_detect,0.8541666666666666,0.8268229166666666,0.8776041666666666,cluster bootstrap
+T3+T4,count19,RF,cap_identify,0.83203125,0.8046875,0.8567708333333334,cluster bootstrap
+T3+T4,count19,RF,cap_fa_benign_mixed,0.0,0.0,0.3084971078187607,Clopper-Pearson over 10 captures
+T3+T4,count19,RF,cap_fa_benign_refused,1.0,0.6915028921812392,1.0,Clopper-Pearson over 10 captures

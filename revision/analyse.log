@@ -1,0 +1,172 @@
+done batchC ('none', '-', 'rules')
+done batchC ('T3+T4', 'count19', 'DT')
+done batchC ('T3+T4', 'count19', 'RF')
+done batchC ('T3+T4', 'count19', 'XGBoost')
+done batchC ('T3+T4', 'count19', 'MLP')
+done batchC ('T3+T4', 'count19', 'MLP-balanced')
+done batchC ('T3+T4', 'count19', 'CNN-BiLSTM')
+done batchC ('T3+T4', 'count19', 'CNN-BiLSTM-Attn')
+done batchC ('all_earlier', 'count19', 'DT')
+done batchC ('all_earlier', 'count19', 'RF')
+done batchC ('all_earlier', 'count19', 'XGBoost')
+done batchC ('all_earlier', 'count19', 'MLP')
+done batchC ('all_earlier', 'count19', 'MLP-balanced')
+done batchC ('all_earlier', 'count19', 'CNN-BiLSTM')
+done batchC ('all_earlier', 'count19', 'CNN-BiLSTM-Attn')
+done batchC ('T3+T4', 'norm14', 'DT')
+done batchC ('T3+T4', 'norm14', 'RF')
+done batchC ('T3+T4', 'norm14', 'XGBoost')
+done batchC ('T3+T4', 'norm14', 'MLP')
+done batchC ('T3+T4', 'norm14', 'MLP-balanced')
+done batchC ('T3+T4', 'norm14', 'CNN-BiLSTM')
+done batchC ('T3+T4', 'norm14', 'CNN-BiLSTM-Attn')
+done batchC ('all_earlier', 'norm14', 'DT')
+done batchC ('all_earlier', 'norm14', 'RF')
+done batchC ('all_earlier', 'norm14', 'XGBoost')
+done batchC ('all_earlier', 'norm14', 'MLP')
+done batchC ('all_earlier', 'norm14', 'MLP-balanced')
+done batchC ('all_earlier', 'norm14', 'CNN-BiLSTM')
+done batchC ('all_earlier', 'norm14', 'CNN-BiLSTM-Attn')
+done cross ('T3+T4', '-', 'rules')
+done cross ('T3+T4', 'count19', 'DT')
+done cross ('T3+T4', 'count19', 'RF')
+done cross ('T3+T4', 'count19', 'XGBoost')
+done cross ('T3+T4', 'count19', 'MLP')
+done cross ('T3+T4', 'count19', 'MLP-balanced')
+done cross ('T3+T4', 'count19', 'CNN-BiLSTM')
+done cross ('T3+T4', 'count19', 'CNN-BiLSTM-Attn')
+done cross ('T3+T4', 'norm14', 'DT')
+done cross ('T3+T4', 'norm14', 'RF')
+done cross ('T3+T4', 'norm14', 'XGBoost')
+done cross ('T3+T4', 'norm14', 'MLP')
+done cross ('T3+T4', 'norm14', 'MLP-balanced')
+done cross ('T3+T4', 'norm14', 'CNN-BiLSTM')
+done cross ('T3+T4', 'norm14', 'CNN-BiLSTM-Attn')
+done cross_tuned ('T3+T4', 'count19', 'DT')
+done cross_tuned ('T3+T4', 'count19', 'RF')
+done cross_tuned ('T3+T4', 'count19', 'XGBoost')
+done cross_tuned ('T3+T4', 'count19', 'MLP')
+done cross_tuned ('T3+T4', 'count19', 'CNN-BiLSTM')
+done cross_tuned ('T3+T4', 'count19', 'CNN-BiLSTM-Attn')
+done in_dist ('cv', '-', 'rules')
+done in_dist ('cv', 'all22', 'DT')
+done in_dist ('cv', 'all22', 'RF')
+done in_dist ('cv', 'all22', 'XGBoost')
+done in_dist ('cv', 'all22', 'MLP')
+done in_dist ('cv', 'all22', 'CNN-BiLSTM')
+done in_dist ('cv', 'all22', 'CNN-BiLSTM-Attn')
+done in_dist ('cv', 'count19', 'DT')
+done in_dist ('cv', 'count19', 'RF')
+done in_dist ('cv', 'count19', 'XGBoost')
+done in_dist ('cv', 'count19', 'MLP')
+done in_dist ('cv', 'count19', 'CNN-BiLSTM')
+done in_dist ('cv', 'count19', 'CNN-BiLSTM-Attn')
+done in_dist ('cv', 'no_src', 'DT')
+done in_dist ('cv', 'no_src', 'RF')
+done in_dist ('cv', 'no_src', 'XGBoost')
+done in_dist ('cv', 'no_src', 'MLP')
+done in_dist ('cv', 'no_src', 'CNN-BiLSTM')
+done in_dist ('cv', 'no_src', 'CNN-BiLSTM-Attn')
+done in_dist ('cv', 'norm14', 'DT')
+done in_dist ('cv', 'norm14', 'RF')
+done in_dist ('cv', 'norm14', 'XGBoost')
+done in_dist ('cv', 'norm14', 'MLP')
+done in_dist ('cv', 'norm14', 'CNN-BiLSTM')
+done in_dist ('cv', 'norm14', 'CNN-BiLSTM-Attn')
+done w120_batchC ('none', '-', 'rules')
+done w120_batchC ('T3+T4', 'count19', 'DT')
+done w120_batchC ('T3+T4', 'count19', 'RF')
+done w120_batchC ('T3+T4', 'count19', 'XGBoost')
+done w120_batchC ('T3+T4', 'count19', 'MLP')
+done w120_batchC ('T3+T4', 'count19', 'MLP-balanced')
+done w120_batchC ('T3+T4', 'count19', 'CNN-BiLSTM')
+done w120_batchC ('T3+T4', 'count19', 'CNN-BiLSTM-Attn')
+done w120_batchC ('all_earlier', 'count19', 'DT')
+done w120_batchC ('all_earlier', 'count19', 'RF')
+done w120_batchC ('all_earlier', 'count19', 'XGBoost')
+done w120_batchC ('all_earlier', 'count19', 'MLP')
+done w120_batchC ('all_earlier', 'count19', 'MLP-balanced')
+done w120_batchC ('all_earlier', 'count19', 'CNN-BiLSTM')
+done w120_batchC ('all_earlier', 'count19', 'CNN-BiLSTM-Attn')
+done w120_batchC ('T3+T4', 'norm14', 'DT')
+done w120_batchC ('T3+T4', 'norm14', 'RF')
+done w120_batchC ('T3+T4', 'norm14', 'XGBoost')
+done w120_batchC ('T3+T4', 'norm14', 'MLP')
+done w120_batchC ('T3+T4', 'norm14', 'MLP-balanced')
+done w120_batchC ('T3+T4', 'norm14', 'CNN-BiLSTM')
+done w120_batchC ('T3+T4', 'norm14', 'CNN-BiLSTM-Attn')
+done w120_batchC ('all_earlier', 'norm14', 'DT')
+done w120_batchC ('all_earlier', 'norm14', 'RF')
+done w120_batchC ('all_earlier', 'norm14', 'XGBoost')
+done w120_batchC ('all_earlier', 'norm14', 'MLP')
+done w120_batchC ('all_earlier', 'norm14', 'MLP-balanced')
+done w120_batchC ('all_earlier', 'norm14', 'CNN-BiLSTM')
+done w120_batchC ('all_earlier', 'norm14', 'CNN-BiLSTM-Attn')
+done w120_cross ('T3+T4', '-', 'rules')
+done w120_cross ('T3+T4', 'count19', 'DT')
+done w120_cross ('T3+T4', 'count19', 'RF')
+done w120_cross ('T3+T4', 'count19', 'XGBoost')
+done w120_cross ('T3+T4', 'count19', 'MLP')
+done w120_cross ('T3+T4', 'count19', 'MLP-balanced')
+done w120_cross ('T3+T4', 'count19', 'CNN-BiLSTM')
+done w120_cross ('T3+T4', 'count19', 'CNN-BiLSTM-Attn')
+done w120_cross ('T3+T4', 'norm14', 'DT')
+done w120_cross ('T3+T4', 'norm14', 'RF')
+done w120_cross ('T3+T4', 'norm14', 'XGBoost')
+done w120_cross ('T3+T4', 'norm14', 'MLP')
+done w120_cross ('T3+T4', 'norm14', 'MLP-balanced')
+done w120_cross ('T3+T4', 'norm14', 'CNN-BiLSTM')
+done w120_cross ('T3+T4', 'norm14', 'CNN-BiLSTM-Attn')
+done w120_in_dist ('cv', '-', 'rules')
+done w120_in_dist ('cv', 'count19', 'DT')
+done w120_in_dist ('cv', 'count19', 'RF')
+done w120_in_dist ('cv', 'count19', 'XGBoost')
+done w120_in_dist ('cv', 'count19', 'MLP')
+done w120_in_dist ('cv', 'count19', 'CNN-BiLSTM')
+done w120_in_dist ('cv', 'count19', 'CNN-BiLSTM-Attn')
+done w120_in_dist ('cv', 'norm14', 'DT')
+done w120_in_dist ('cv', 'norm14', 'RF')
+done w120_in_dist ('cv', 'norm14', 'XGBoost')
+done w120_in_dist ('cv', 'norm14', 'MLP')
+done w120_in_dist ('cv', 'norm14', 'CNN-BiLSTM')
+done w120_in_dist ('cv', 'norm14', 'CNN-BiLSTM-Attn')
+                                      window_share_correct_frozen_primary  run_mean_share_correct_posthoc  runs_detected_posthoc  runs_majority_correct_posthoc  n_runs
+regime      features model                                                                                                                                             
+T3+T4       count19  CNN-BiLSTM                                     0.441                           0.569                  1.000                          0.500      14
+                     CNN-BiLSTM-Attn                                0.611                           0.714                  1.000                          0.667      14
+                     DT                                             0.437                           0.482                  0.929                          0.429      14
+                     MLP                                            0.112                           0.541                  1.000                          0.524      14
+                     RF                                             0.802                           0.778                  1.000                          0.738      14
+                     XGBoost                                        0.190                           0.184                  0.714                          0.071      14
+            norm14   CNN-BiLSTM                                     0.420                           0.643                  0.905                          0.643      14
+                     CNN-BiLSTM-Attn                                0.680                           0.761                  1.000                          0.762      14
+                     DT                                             0.628                           0.667                  1.000                          0.667      14
+                     MLP                                            0.637                           0.738                  1.000                          0.738      14
+                     RF                                             0.836                           0.854                  1.000                          0.857      14
+                     XGBoost                                        0.654                           0.786                  1.000                          0.786      14
+all_earlier count19  CNN-BiLSTM                                     0.704                           0.723                  1.000                          0.667      14
+                     CNN-BiLSTM-Attn                                0.639                           0.721                  1.000                          0.667      14
+                     DT                                             0.452                           0.488                  1.000                          0.405      14
+                     MLP                                            0.660                           0.788                  1.000                          0.786      14
+                     RF                                             0.761                           0.820                  1.000                          0.810      14
+                     XGBoost                                        0.585                           0.446                  0.929                          0.286      14
+            norm14   CNN-BiLSTM                                     0.917                           0.876                  1.000                          0.833      14
+                     CNN-BiLSTM-Attn                                0.985                           0.893                  1.000                          0.857      14
+                     DT                                             0.820                           0.857                  1.000                          0.857      14
+                     MLP                                            0.933                           0.905                  1.000                          0.905      14
+                     RF                                             0.990                           0.929                  1.000                          0.929      14
+                     XGBoost                                        0.820                           0.857                  1.000                          0.857      14
+all_own     count19  CNN-BiLSTM                                     0.621                           0.643                  0.976                          0.548      14
+                     CNN-BiLSTM-Attn                                0.400                           0.591                  1.000                          0.524      14
+                     DT                                             0.644                           0.714                  1.000                          0.643      14
+                     MLP                                            0.654                           0.786                  1.000                          0.786      14
+                     RF                                             0.865                           0.819                  1.000                          0.762      14
+                     XGBoost                                        0.644                           0.714                  1.000                          0.643      14
+            norm14   CNN-BiLSTM                                     0.969                           0.839                  0.929                          0.786      14
+                     CNN-BiLSTM-Attn                                0.971                           0.839                  0.929                          0.786      14
+                     DT                                             0.795                           0.732                  0.929                          0.643      14
+                     MLP                                            0.971                           0.839                  0.929                          0.786      14
+                     RF                                             0.990                           0.929                  1.000                          0.929      14
+                     XGBoost                                        0.800                           0.768                  0.929                          0.714      14
+none        -        rules                                          0.820                           0.857                  0.929                          0.857      14
+DONE

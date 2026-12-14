@@ -1,0 +1,6 @@
+done nested_xgb 0 {'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.1}
+done nested_xgb 1 {'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.1}
+done nested_xgb 2 {'max_leaves': 15, 'n_estimators': 500, 'learning_rate': 0.05}
+done nested_xgb 3 {'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.1}
+done nested_xgb 4 {'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.1}
+DONE nested_xgb

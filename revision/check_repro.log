@@ -1,0 +1,74 @@
+in-distribution count19: compared 75 of 75 published values | identical (<1e-9): 75 | max |diff| 0.0000
+   mean over 15 splits, published vs rerun:
+                 published   rerun
+model                             
+CNN-BiLSTM          0.9988  0.9988
+CNN-BiLSTM-Attn     0.9978  0.9978
+DT                  0.9982  0.9982
+MLP                 0.9993  0.9993
+RF                  0.9985  0.9985
+XGBoost                NaN  0.9981
+rules                  NaN  0.9911
+in-distribution all22: compared 75 of 75 published values | identical (<1e-9): 75 | max |diff| 0.0000
+   mean over 15 splits, published vs rerun:
+                 published   rerun
+model                             
+CNN-BiLSTM          0.9982  0.9982
+CNN-BiLSTM-Attn     0.9982  0.9982
+DT                  0.9982  0.9982
+MLP                 0.9995  0.9995
+RF                  0.9985  0.9985
+XGBoost                NaN  0.9981
+rules                  NaN  0.9911
+in-distribution no_src: compared 75 of 75 published values | identical (<1e-9): 75 | max |diff| 0.0000
+   mean over 15 splits, published vs rerun:
+                 published   rerun
+model                             
+CNN-BiLSTM          0.9334  0.9334
+CNN-BiLSTM-Attn     0.9238  0.9238
+DT                  0.9613  0.9613
+MLP                 0.9348  0.9348
+RF                  0.9628  0.9628
+XGBoost                NaN  0.9547
+rules                  NaN  0.9911
+in-distribution norm14: compared 75 of 75 published values | identical (<1e-9): 75 | max |diff| 0.0000
+   mean over 15 splits, published vs rerun:
+                 published   rerun
+model                             
+CNN-BiLSTM          0.9953  0.9953
+CNN-BiLSTM-Attn     0.9994  0.9994
+DT                  1.0000  1.0000
+MLP                 1.0000  1.0000
+RF                  1.0000  1.0000
+XGBoost                NaN  0.9962
+rules                  NaN  0.9911
+cross count19: compared 15 of 15 published values | identical (<1e-9): 15 | max |diff| 0.0000
+                 published  rerun
+model                            
+CNN-BiLSTM           0.435  0.435
+CNN-BiLSTM-Attn      0.393  0.393
+DT                   0.715  0.715
+MLP                  0.403  0.403
+RF                   0.741  0.741
+MLP-balanced           NaN  0.385
+XGBoost                NaN  0.528
+cross norm14: compared 15 of 15 published values | identical (<1e-9): 15 | max |diff| 0.0000
+                 published  rerun
+model                            
+CNN-BiLSTM           0.786  0.786
+CNN-BiLSTM-Attn      0.778  0.778
+DT                   0.928  0.928
+MLP                  0.876  0.876
+RF                   0.897  0.897
+MLP-balanced           NaN  0.880
+XGBoost                NaN  0.887
+cross tuned (published configurations): compared 15 of 15 published values | identical (<1e-9): 15 | max |diff| 0.0000
+                 published  rerun
+model                            
+CNN-BiLSTM           0.412  0.412
+CNN-BiLSTM-Attn      0.330  0.330
+DT                   0.715  0.715
+MLP                  0.417  0.417
+RF                   0.741  0.741
+XGBoost                NaN  0.530
+batch C (frozen): compared 61 of 61 published values | identical (<1e-9): 61 | max |diff| 0.0000

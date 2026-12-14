@@ -1,0 +1,6 @@
+model,fold,cfg,inner_cv
+XGBoost,0,"{'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.1}",0.9983064554493127
+XGBoost,1,"{'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.1}",0.9983064554493127
+XGBoost,2,"{'max_leaves': 15, 'n_estimators': 500, 'learning_rate': 0.05}",0.996537503890445
+XGBoost,3,"{'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.1}",0.9982239982239983
+XGBoost,4,"{'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.1}",0.9983064554493127

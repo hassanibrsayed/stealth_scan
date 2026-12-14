@@ -1,0 +1,6 @@
+('pcaps2', 'DECOY') {'captures': 105, 'arp_requests_for_gateway': 994, 'captures_with_arp_request': 105, 'spoofed_source_addresses': 525}
+('pcaps2', 'other') {'captures': 500}
+('pcaps_c', 'other') {'captures': 260}
+('pcaps_c', 'DECOY') {'captures': 16, 'arp_requests_for_gateway': 36, 'captures_with_arp_request': 16, 'spoofed_source_addresses': 80}
+('pcaps2_hard', 'other') {'captures': 110}
+('hard_b', 'other') {'captures': 110}

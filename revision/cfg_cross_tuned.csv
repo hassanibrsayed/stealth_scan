@@ -1,0 +1,19 @@
+model,seed,cfg,inner_cv
+DT,0,"{'d': None, 'l': 1}",
+RF,0,"{'d': None, 'l': 1, 'mf': 'sqrt'}",
+XGBoost,0,"{'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.05}",0.9936997553597088
+MLP,0,"{'h': (128, 64), 'a': 0.0001}",
+CNN-BiLSTM,0,"{'c': (16, 32, 32, 0.2)}",
+CNN-BiLSTM-Attn,0,"{'c': (16, 32, 32, 0.2)}",
+DT,1,"{'d': None, 'l': 1}",
+RF,1,"{'d': None, 'l': 1, 'mf': 'sqrt'}",
+XGBoost,1,"{'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.05}",0.9847009878593328
+MLP,1,"{'h': (64,), 'a': 0.0001}",
+CNN-BiLSTM,1,"{'c': (16, 32, 32, 0.2)}",
+CNN-BiLSTM-Attn,1,"{'c': (16, 32, 32, 0.2)}",
+DT,2,"{'d': None, 'l': 1}",
+RF,2,"{'d': None, 'l': 1, 'mf': 'sqrt'}",
+XGBoost,2,"{'max_leaves': 15, 'n_estimators': 200, 'learning_rate': 0.05}",0.9934168860118584
+MLP,2,"{'h': (64,), 'a': 0.0001}",
+CNN-BiLSTM,2,"{'c': (16, 32, 32, 0.2)}",
+CNN-BiLSTM-Attn,2,"{'c': (16, 32, 32, 0.2)}",

@@ -1,8 +1,7 @@
 # Stealth port-scan detection: testbed data, code and results
 
 Code, window-level feature files, frozen protocols and result files for the manuscript
-*"What Does a Cross-Condition Test Measure? Packet-Volume Confounds, Rule Baselines and
-Frozen Confirmation in Stealth Port-Scan Detection"* (under review).
+*"code and data for a manuscript under review "* (under review).
 
 All scan traffic is real Nmap traffic generated in an isolated VirtualBox testbed
 (attacker 10.0.10.100, target 10.0.10.20, internal network only).
